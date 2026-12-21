@@ -1,0 +1,874 @@
+Module	Section	Sample Name	Source
+QualiMap	genome_results	qualimap | star | bam | 1dpf-AB-C-1 | 1dpf-AB-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-C-1/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 1dpf-AB-C-2 | 1dpf-AB-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-C-2/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 1dpf-AB-V-3 | 1dpf-AB-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-V-3/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 1dpf-AB-C-3 | 1dpf-AB-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-C-3/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 1dpf-AB-C-5 | 1dpf-AB-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-C-5/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 1dpf-AB-V-2 | 1dpf-AB-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-V-2/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 1dpf-AB-C-4 | 1dpf-AB-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-C-4/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 1dpf-AB-V-1 | 1dpf-AB-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-V-1/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 1dpf-AB-C-6 | 1dpf-AB-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-C-6/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 1dpf-AB-V-5 | 1dpf-AB-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-V-5/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 1dpf-AB-V-4 | 1dpf-AB-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-V-4/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 1dpf-AB-V-6 | 1dpf-AB-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-V-6/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 1dpf-fmr1-C-3 | 1dpf-fmr1-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-C-3/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 1dpf-fmr1-C-1B | 1dpf-fmr1-C-1B	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-C-1B/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 1dpf-fmr1-C-2 | 1dpf-fmr1-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-C-2/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 1dpf-fmr1-C-5 | 1dpf-fmr1-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-C-5/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 1dpf-fmr1-C-4 | 1dpf-fmr1-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-C-4/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 1dpf-fmr1-C-6 | 1dpf-fmr1-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-C-6/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 1dpf-fmr1-V-2 | 1dpf-fmr1-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-V-2/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 1dpf-fmr1-V-1 | 1dpf-fmr1-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-V-1/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 1dpf-fmr1-V-3_S1_L001 | 1dpf-fmr1-V-3_S1_L001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-V-3_S1_L001/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 1dpf-fmr1-V-6 | 1dpf-fmr1-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-V-6/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 1dpf-fmr1-V-4 | 1dpf-fmr1-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-V-4/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 1dpf-fmr1-V-5 | 1dpf-fmr1-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-V-5/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 2dpf-AB-C-1 | 2dpf-AB-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-C-1/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 2dpf-AB-C-2 | 2dpf-AB-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-C-2/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 2dpf-AB-C-4 | 2dpf-AB-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-C-4/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 2dpf-AB-C-3 | 2dpf-AB-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-C-3/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 2dpf-AB-C-5 | 2dpf-AB-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-C-5/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 2dpf-AB-C-6 | 2dpf-AB-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-C-6/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 2dpf-AB-V-3 | 2dpf-AB-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-V-3/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 2dpf-AB-V-1 | 2dpf-AB-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-V-1/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 2dpf-AB-V-2 | 2dpf-AB-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-V-2/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 2dpf-AB-V-4 | 2dpf-AB-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-V-4/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 2dpf-AB-V-5 | 2dpf-AB-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-V-5/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 2dpf-AB-V-6 | 2dpf-AB-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-V-6/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 2dpf-fmr1-C-2 | 2dpf-fmr1-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-C-2/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 2dpf-fmr1-C-1 | 2dpf-fmr1-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-C-1/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 2dpf-fmr1-C-4 | 2dpf-fmr1-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-C-4/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 2dpf-fmr1-C-3 | 2dpf-fmr1-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-C-3/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 2dpf-fmr1-C-5 | 2dpf-fmr1-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-C-5/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 2dpf-fmr1-C-6 | 2dpf-fmr1-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-C-6/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 2dpf-fmr1-V-2 | 2dpf-fmr1-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-V-2/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 2dpf-fmr1-V-1 | 2dpf-fmr1-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-V-1/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 2dpf-fmr1-V-4 | 2dpf-fmr1-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-V-4/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 2dpf-fmr1-V-6 | 2dpf-fmr1-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-V-6/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 2dpf-fmr1-V-5 | 2dpf-fmr1-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-V-5/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 2dpf-fmr1-V-3 | 2dpf-fmr1-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-V-3/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 3dpf-AB-C-1 | 3dpf-AB-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-C-1/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 3dpf-AB-C-2 | 3dpf-AB-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-C-2/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 3dpf-AB-C-3 | 3dpf-AB-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-C-3/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 3dpf-AB-C-4 | 3dpf-AB-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-C-4/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 3dpf-AB-C-6 | 3dpf-AB-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-C-6/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 3dpf-AB-V-1 | 3dpf-AB-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-V-1/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 3dpf-AB-C-5 | 3dpf-AB-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-C-5/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 3dpf-AB-V-3 | 3dpf-AB-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-V-3/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 3dpf-AB-V-2 | 3dpf-AB-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-V-2/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 3dpf-AB-V-4 | 3dpf-AB-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-V-4/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 3dpf-fmr1-C-1 | 3dpf-fmr1-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-C-1/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 3dpf-fmr1-C-2 | 3dpf-fmr1-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-C-2/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 3dpf-AB-V-6 | 3dpf-AB-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-V-6/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 3dpf-AB-V-5 | 3dpf-AB-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-V-5/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 3dpf-fmr1-C-6 | 3dpf-fmr1-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-C-6/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 3dpf-fmr1-C-5 | 3dpf-fmr1-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-C-5/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 3dpf-fmr1-C-4 | 3dpf-fmr1-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-C-4/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 3dpf-fmr1-C-3 | 3dpf-fmr1-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-C-3/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 3dpf-fmr1-V-1 | 3dpf-fmr1-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-V-1/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 3dpf-fmr1-V-2 | 3dpf-fmr1-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-V-2/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 3dpf-fmr1-V-3 | 3dpf-fmr1-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-V-3/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 3dpf-fmr1-V-4 | 3dpf-fmr1-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-V-4/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 5dpf-AB-C-2 | 5dpf-AB-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-C-2/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 3dpf-fmr1-V-5 | 3dpf-fmr1-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-V-5/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 3dpf-fmr1-V-6 | 3dpf-fmr1-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-V-6/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 5dpf-AB-C-1 | 5dpf-AB-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-C-1/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 5dpf-AB-C-3 | 5dpf-AB-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-C-3/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 5dpf-AB-C-4 | 5dpf-AB-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-C-4/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 5dpf-AB-C-5 | 5dpf-AB-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-C-5/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 5dpf-AB-C-6 | 5dpf-AB-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-C-6/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 5dpf-AB-V-1 | 5dpf-AB-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-V-1/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 5dpf-AB-V-4 | 5dpf-AB-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-V-4/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 5dpf-AB-V-3 | 5dpf-AB-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-V-3/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 5dpf-AB-V-2 | 5dpf-AB-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-V-2/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 5dpf-AB-V-5 | 5dpf-AB-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-V-5/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 5dpf-fmr1-C-2 | 5dpf-fmr1-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-C-2/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 5dpf-fmr1-C-3 | 5dpf-fmr1-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-C-3/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 5dpf-fmr1-C-1 | 5dpf-fmr1-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-C-1/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 5dpf-fmr1-C-5 | 5dpf-fmr1-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-C-5/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 5dpf-fmr1-C-4 | 5dpf-fmr1-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-C-4/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 5dpf-fmr1-C-6 | 5dpf-fmr1-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-C-6/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 5dpf-fmr1-V-2 | 5dpf-fmr1-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-V-2/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 5dpf-fmr1-V-1 | 5dpf-fmr1-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-V-1/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 5dpf-fmr1-V-5 | 5dpf-fmr1-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-V-5/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 5dpf-fmr1-V-6 | 5dpf-fmr1-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-V-6/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 5dpf-fmr1-V-3 | 5dpf-fmr1-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-V-3/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 5dpf-fmr1-V-4 | 5dpf-fmr1-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-V-4/genome_results.txt
+QualiMap	genome_results	qualimap | star | bam | 5dpf-AB-V-6 | 5dpf-AB-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-V-6/genome_results.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 1dpf-AB-C-1 | raw_data_qualimapReport | 1dpf-AB-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-C-1/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 1dpf-AB-C-2 | raw_data_qualimapReport | 1dpf-AB-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-C-2/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 1dpf-AB-V-3 | raw_data_qualimapReport | 1dpf-AB-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-V-3/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 1dpf-AB-C-3 | raw_data_qualimapReport | 1dpf-AB-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-C-3/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 1dpf-AB-C-5 | raw_data_qualimapReport | 1dpf-AB-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-C-5/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 1dpf-AB-V-2 | raw_data_qualimapReport | 1dpf-AB-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-V-2/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 1dpf-AB-C-4 | raw_data_qualimapReport | 1dpf-AB-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-C-4/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 1dpf-AB-V-1 | raw_data_qualimapReport | 1dpf-AB-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-V-1/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 1dpf-AB-C-6 | raw_data_qualimapReport | 1dpf-AB-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-C-6/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 1dpf-AB-V-5 | raw_data_qualimapReport | 1dpf-AB-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-V-5/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 1dpf-AB-V-4 | raw_data_qualimapReport | 1dpf-AB-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-V-4/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 1dpf-AB-V-6 | raw_data_qualimapReport | 1dpf-AB-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-V-6/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 1dpf-fmr1-C-3 | raw_data_qualimapReport | 1dpf-fmr1-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-C-3/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 1dpf-fmr1-C-1B | raw_data_qualimapReport | 1dpf-fmr1-C-1B	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-C-1B/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 1dpf-fmr1-C-2 | raw_data_qualimapReport | 1dpf-fmr1-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-C-2/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 1dpf-fmr1-C-5 | raw_data_qualimapReport | 1dpf-fmr1-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-C-5/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 1dpf-fmr1-C-4 | raw_data_qualimapReport | 1dpf-fmr1-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-C-4/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 1dpf-fmr1-C-6 | raw_data_qualimapReport | 1dpf-fmr1-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-C-6/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 1dpf-fmr1-V-2 | raw_data_qualimapReport | 1dpf-fmr1-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-V-2/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 1dpf-fmr1-V-1 | raw_data_qualimapReport | 1dpf-fmr1-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-V-1/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 1dpf-fmr1-V-3_S1_L001 | raw_data_qualimapReport | 1dpf-fmr1-V-3_S1_L001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-V-3_S1_L001/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 1dpf-fmr1-V-6 | raw_data_qualimapReport | 1dpf-fmr1-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-V-6/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 1dpf-fmr1-V-4 | raw_data_qualimapReport | 1dpf-fmr1-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-V-4/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 1dpf-fmr1-V-5 | raw_data_qualimapReport | 1dpf-fmr1-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-V-5/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 2dpf-AB-C-1 | raw_data_qualimapReport | 2dpf-AB-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-C-1/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 2dpf-AB-C-2 | raw_data_qualimapReport | 2dpf-AB-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-C-2/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 2dpf-AB-C-4 | raw_data_qualimapReport | 2dpf-AB-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-C-4/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 2dpf-AB-C-3 | raw_data_qualimapReport | 2dpf-AB-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-C-3/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 2dpf-AB-C-5 | raw_data_qualimapReport | 2dpf-AB-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-C-5/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 2dpf-AB-C-6 | raw_data_qualimapReport | 2dpf-AB-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-C-6/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 2dpf-AB-V-3 | raw_data_qualimapReport | 2dpf-AB-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-V-3/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 2dpf-AB-V-1 | raw_data_qualimapReport | 2dpf-AB-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-V-1/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 2dpf-AB-V-2 | raw_data_qualimapReport | 2dpf-AB-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-V-2/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 2dpf-AB-V-4 | raw_data_qualimapReport | 2dpf-AB-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-V-4/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 2dpf-AB-V-5 | raw_data_qualimapReport | 2dpf-AB-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-V-5/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 2dpf-AB-V-6 | raw_data_qualimapReport | 2dpf-AB-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-V-6/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 2dpf-fmr1-C-2 | raw_data_qualimapReport | 2dpf-fmr1-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-C-2/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 2dpf-fmr1-C-1 | raw_data_qualimapReport | 2dpf-fmr1-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-C-1/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 2dpf-fmr1-C-4 | raw_data_qualimapReport | 2dpf-fmr1-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-C-4/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 2dpf-fmr1-C-3 | raw_data_qualimapReport | 2dpf-fmr1-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-C-3/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 2dpf-fmr1-C-5 | raw_data_qualimapReport | 2dpf-fmr1-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-C-5/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 2dpf-fmr1-C-6 | raw_data_qualimapReport | 2dpf-fmr1-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-C-6/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 2dpf-fmr1-V-2 | raw_data_qualimapReport | 2dpf-fmr1-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-V-2/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 2dpf-fmr1-V-1 | raw_data_qualimapReport | 2dpf-fmr1-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-V-1/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 2dpf-fmr1-V-4 | raw_data_qualimapReport | 2dpf-fmr1-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-V-4/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 2dpf-fmr1-V-6 | raw_data_qualimapReport | 2dpf-fmr1-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-V-6/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 2dpf-fmr1-V-5 | raw_data_qualimapReport | 2dpf-fmr1-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-V-5/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 2dpf-fmr1-V-3 | raw_data_qualimapReport | 2dpf-fmr1-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-V-3/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 3dpf-AB-C-1 | raw_data_qualimapReport | 3dpf-AB-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-C-1/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 3dpf-AB-C-2 | raw_data_qualimapReport | 3dpf-AB-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-C-2/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 3dpf-AB-C-3 | raw_data_qualimapReport | 3dpf-AB-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-C-3/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 3dpf-AB-C-4 | raw_data_qualimapReport | 3dpf-AB-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-C-4/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 3dpf-AB-C-6 | raw_data_qualimapReport | 3dpf-AB-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-C-6/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 3dpf-AB-V-1 | raw_data_qualimapReport | 3dpf-AB-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-V-1/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 3dpf-AB-C-5 | raw_data_qualimapReport | 3dpf-AB-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-C-5/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 3dpf-AB-V-3 | raw_data_qualimapReport | 3dpf-AB-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-V-3/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 3dpf-AB-V-2 | raw_data_qualimapReport | 3dpf-AB-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-V-2/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 3dpf-AB-V-4 | raw_data_qualimapReport | 3dpf-AB-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-V-4/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 3dpf-fmr1-C-1 | raw_data_qualimapReport | 3dpf-fmr1-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-C-1/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 3dpf-fmr1-C-2 | raw_data_qualimapReport | 3dpf-fmr1-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-C-2/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 3dpf-AB-V-6 | raw_data_qualimapReport | 3dpf-AB-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-V-6/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 3dpf-AB-V-5 | raw_data_qualimapReport | 3dpf-AB-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-V-5/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 3dpf-fmr1-C-6 | raw_data_qualimapReport | 3dpf-fmr1-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-C-6/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 3dpf-fmr1-C-5 | raw_data_qualimapReport | 3dpf-fmr1-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-C-5/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 3dpf-fmr1-C-4 | raw_data_qualimapReport | 3dpf-fmr1-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-C-4/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 3dpf-fmr1-C-3 | raw_data_qualimapReport | 3dpf-fmr1-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-C-3/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 3dpf-fmr1-V-1 | raw_data_qualimapReport | 3dpf-fmr1-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-V-1/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 3dpf-fmr1-V-2 | raw_data_qualimapReport | 3dpf-fmr1-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-V-2/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 3dpf-fmr1-V-3 | raw_data_qualimapReport | 3dpf-fmr1-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-V-3/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 3dpf-fmr1-V-4 | raw_data_qualimapReport | 3dpf-fmr1-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-V-4/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 5dpf-AB-C-2 | raw_data_qualimapReport | 5dpf-AB-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-C-2/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 3dpf-fmr1-V-5 | raw_data_qualimapReport | 3dpf-fmr1-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-V-5/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 3dpf-fmr1-V-6 | raw_data_qualimapReport | 3dpf-fmr1-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-V-6/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 5dpf-AB-C-1 | raw_data_qualimapReport | 5dpf-AB-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-C-1/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 5dpf-AB-C-3 | raw_data_qualimapReport | 5dpf-AB-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-C-3/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 5dpf-AB-C-4 | raw_data_qualimapReport | 5dpf-AB-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-C-4/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 5dpf-AB-C-5 | raw_data_qualimapReport | 5dpf-AB-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-C-5/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 5dpf-AB-C-6 | raw_data_qualimapReport | 5dpf-AB-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-C-6/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 5dpf-AB-V-1 | raw_data_qualimapReport | 5dpf-AB-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-V-1/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 5dpf-AB-V-4 | raw_data_qualimapReport | 5dpf-AB-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-V-4/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 5dpf-AB-V-3 | raw_data_qualimapReport | 5dpf-AB-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-V-3/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 5dpf-AB-V-2 | raw_data_qualimapReport | 5dpf-AB-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-V-2/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 5dpf-AB-V-5 | raw_data_qualimapReport | 5dpf-AB-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-V-5/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 5dpf-fmr1-C-2 | raw_data_qualimapReport | 5dpf-fmr1-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-C-2/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 5dpf-fmr1-C-3 | raw_data_qualimapReport | 5dpf-fmr1-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-C-3/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 5dpf-fmr1-C-1 | raw_data_qualimapReport | 5dpf-fmr1-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-C-1/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 5dpf-fmr1-C-5 | raw_data_qualimapReport | 5dpf-fmr1-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-C-5/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 5dpf-fmr1-C-4 | raw_data_qualimapReport | 5dpf-fmr1-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-C-4/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 5dpf-fmr1-C-6 | raw_data_qualimapReport | 5dpf-fmr1-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-C-6/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 5dpf-fmr1-V-2 | raw_data_qualimapReport | 5dpf-fmr1-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-V-2/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 5dpf-fmr1-V-1 | raw_data_qualimapReport | 5dpf-fmr1-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-V-1/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 5dpf-fmr1-V-5 | raw_data_qualimapReport | 5dpf-fmr1-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-V-5/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 5dpf-fmr1-V-6 | raw_data_qualimapReport | 5dpf-fmr1-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-V-6/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 5dpf-fmr1-V-3 | raw_data_qualimapReport | 5dpf-fmr1-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-V-3/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 5dpf-fmr1-V-4 | raw_data_qualimapReport | 5dpf-fmr1-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-V-4/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	coverage_histogram	qualimap | star | bam | 5dpf-AB-V-6 | raw_data_qualimapReport | 5dpf-AB-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-V-6/raw_data_qualimapReport/coverage_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 1dpf-AB-C-1 | raw_data_qualimapReport | 1dpf-AB-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-C-1/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 1dpf-AB-C-2 | raw_data_qualimapReport | 1dpf-AB-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-C-2/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 1dpf-AB-V-3 | raw_data_qualimapReport | 1dpf-AB-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-V-3/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 1dpf-AB-C-3 | raw_data_qualimapReport | 1dpf-AB-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-C-3/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 1dpf-AB-C-5 | raw_data_qualimapReport | 1dpf-AB-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-C-5/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 1dpf-AB-V-2 | raw_data_qualimapReport | 1dpf-AB-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-V-2/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 1dpf-AB-C-4 | raw_data_qualimapReport | 1dpf-AB-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-C-4/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 1dpf-AB-V-1 | raw_data_qualimapReport | 1dpf-AB-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-V-1/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 1dpf-AB-C-6 | raw_data_qualimapReport | 1dpf-AB-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-C-6/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 1dpf-AB-V-5 | raw_data_qualimapReport | 1dpf-AB-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-V-5/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 1dpf-AB-V-4 | raw_data_qualimapReport | 1dpf-AB-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-V-4/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 1dpf-AB-V-6 | raw_data_qualimapReport | 1dpf-AB-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-V-6/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 1dpf-fmr1-C-3 | raw_data_qualimapReport | 1dpf-fmr1-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-C-3/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 1dpf-fmr1-C-1B | raw_data_qualimapReport | 1dpf-fmr1-C-1B	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-C-1B/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 1dpf-fmr1-C-2 | raw_data_qualimapReport | 1dpf-fmr1-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-C-2/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 1dpf-fmr1-C-5 | raw_data_qualimapReport | 1dpf-fmr1-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-C-5/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 1dpf-fmr1-C-4 | raw_data_qualimapReport | 1dpf-fmr1-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-C-4/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 1dpf-fmr1-C-6 | raw_data_qualimapReport | 1dpf-fmr1-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-C-6/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 1dpf-fmr1-V-2 | raw_data_qualimapReport | 1dpf-fmr1-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-V-2/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 1dpf-fmr1-V-1 | raw_data_qualimapReport | 1dpf-fmr1-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-V-1/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 1dpf-fmr1-V-3_S1_L001 | raw_data_qualimapReport | 1dpf-fmr1-V-3_S1_L001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-V-3_S1_L001/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 1dpf-fmr1-V-6 | raw_data_qualimapReport | 1dpf-fmr1-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-V-6/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 1dpf-fmr1-V-4 | raw_data_qualimapReport | 1dpf-fmr1-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-V-4/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 1dpf-fmr1-V-5 | raw_data_qualimapReport | 1dpf-fmr1-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-V-5/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 2dpf-AB-C-1 | raw_data_qualimapReport | 2dpf-AB-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-C-1/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 2dpf-AB-C-2 | raw_data_qualimapReport | 2dpf-AB-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-C-2/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 2dpf-AB-C-4 | raw_data_qualimapReport | 2dpf-AB-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-C-4/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 2dpf-AB-C-3 | raw_data_qualimapReport | 2dpf-AB-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-C-3/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 2dpf-AB-C-5 | raw_data_qualimapReport | 2dpf-AB-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-C-5/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 2dpf-AB-C-6 | raw_data_qualimapReport | 2dpf-AB-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-C-6/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 2dpf-AB-V-3 | raw_data_qualimapReport | 2dpf-AB-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-V-3/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 2dpf-AB-V-1 | raw_data_qualimapReport | 2dpf-AB-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-V-1/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 2dpf-AB-V-2 | raw_data_qualimapReport | 2dpf-AB-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-V-2/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 2dpf-AB-V-4 | raw_data_qualimapReport | 2dpf-AB-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-V-4/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 2dpf-AB-V-5 | raw_data_qualimapReport | 2dpf-AB-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-V-5/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 2dpf-AB-V-6 | raw_data_qualimapReport | 2dpf-AB-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-V-6/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 2dpf-fmr1-C-2 | raw_data_qualimapReport | 2dpf-fmr1-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-C-2/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 2dpf-fmr1-C-1 | raw_data_qualimapReport | 2dpf-fmr1-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-C-1/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 2dpf-fmr1-C-4 | raw_data_qualimapReport | 2dpf-fmr1-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-C-4/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 2dpf-fmr1-C-3 | raw_data_qualimapReport | 2dpf-fmr1-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-C-3/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 2dpf-fmr1-C-5 | raw_data_qualimapReport | 2dpf-fmr1-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-C-5/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 2dpf-fmr1-C-6 | raw_data_qualimapReport | 2dpf-fmr1-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-C-6/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 2dpf-fmr1-V-2 | raw_data_qualimapReport | 2dpf-fmr1-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-V-2/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 2dpf-fmr1-V-1 | raw_data_qualimapReport | 2dpf-fmr1-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-V-1/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 2dpf-fmr1-V-4 | raw_data_qualimapReport | 2dpf-fmr1-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-V-4/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 2dpf-fmr1-V-6 | raw_data_qualimapReport | 2dpf-fmr1-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-V-6/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 2dpf-fmr1-V-5 | raw_data_qualimapReport | 2dpf-fmr1-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-V-5/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 2dpf-fmr1-V-3 | raw_data_qualimapReport | 2dpf-fmr1-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-V-3/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 3dpf-AB-C-1 | raw_data_qualimapReport | 3dpf-AB-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-C-1/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 3dpf-AB-C-2 | raw_data_qualimapReport | 3dpf-AB-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-C-2/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 3dpf-AB-C-3 | raw_data_qualimapReport | 3dpf-AB-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-C-3/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 3dpf-AB-C-4 | raw_data_qualimapReport | 3dpf-AB-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-C-4/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 3dpf-AB-C-6 | raw_data_qualimapReport | 3dpf-AB-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-C-6/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 3dpf-AB-V-1 | raw_data_qualimapReport | 3dpf-AB-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-V-1/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 3dpf-AB-C-5 | raw_data_qualimapReport | 3dpf-AB-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-C-5/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 3dpf-AB-V-3 | raw_data_qualimapReport | 3dpf-AB-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-V-3/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 3dpf-AB-V-2 | raw_data_qualimapReport | 3dpf-AB-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-V-2/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 3dpf-AB-V-4 | raw_data_qualimapReport | 3dpf-AB-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-V-4/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 3dpf-fmr1-C-1 | raw_data_qualimapReport | 3dpf-fmr1-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-C-1/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 3dpf-fmr1-C-2 | raw_data_qualimapReport | 3dpf-fmr1-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-C-2/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 3dpf-AB-V-6 | raw_data_qualimapReport | 3dpf-AB-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-V-6/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 3dpf-AB-V-5 | raw_data_qualimapReport | 3dpf-AB-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-V-5/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 3dpf-fmr1-C-6 | raw_data_qualimapReport | 3dpf-fmr1-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-C-6/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 3dpf-fmr1-C-5 | raw_data_qualimapReport | 3dpf-fmr1-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-C-5/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 3dpf-fmr1-C-4 | raw_data_qualimapReport | 3dpf-fmr1-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-C-4/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 3dpf-fmr1-C-3 | raw_data_qualimapReport | 3dpf-fmr1-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-C-3/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 3dpf-fmr1-V-1 | raw_data_qualimapReport | 3dpf-fmr1-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-V-1/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 3dpf-fmr1-V-2 | raw_data_qualimapReport | 3dpf-fmr1-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-V-2/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 3dpf-fmr1-V-3 | raw_data_qualimapReport | 3dpf-fmr1-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-V-3/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 3dpf-fmr1-V-4 | raw_data_qualimapReport | 3dpf-fmr1-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-V-4/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 5dpf-AB-C-2 | raw_data_qualimapReport | 5dpf-AB-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-C-2/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 3dpf-fmr1-V-5 | raw_data_qualimapReport | 3dpf-fmr1-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-V-5/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 3dpf-fmr1-V-6 | raw_data_qualimapReport | 3dpf-fmr1-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-V-6/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 5dpf-AB-C-1 | raw_data_qualimapReport | 5dpf-AB-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-C-1/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 5dpf-AB-C-3 | raw_data_qualimapReport | 5dpf-AB-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-C-3/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 5dpf-AB-C-4 | raw_data_qualimapReport | 5dpf-AB-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-C-4/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 5dpf-AB-C-5 | raw_data_qualimapReport | 5dpf-AB-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-C-5/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 5dpf-AB-C-6 | raw_data_qualimapReport | 5dpf-AB-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-C-6/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 5dpf-AB-V-1 | raw_data_qualimapReport | 5dpf-AB-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-V-1/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 5dpf-AB-V-4 | raw_data_qualimapReport | 5dpf-AB-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-V-4/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 5dpf-AB-V-3 | raw_data_qualimapReport | 5dpf-AB-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-V-3/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 5dpf-AB-V-2 | raw_data_qualimapReport | 5dpf-AB-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-V-2/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 5dpf-AB-V-5 | raw_data_qualimapReport | 5dpf-AB-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-V-5/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 5dpf-fmr1-C-2 | raw_data_qualimapReport | 5dpf-fmr1-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-C-2/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 5dpf-fmr1-C-3 | raw_data_qualimapReport | 5dpf-fmr1-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-C-3/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 5dpf-fmr1-C-1 | raw_data_qualimapReport | 5dpf-fmr1-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-C-1/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 5dpf-fmr1-C-5 | raw_data_qualimapReport | 5dpf-fmr1-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-C-5/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 5dpf-fmr1-C-4 | raw_data_qualimapReport | 5dpf-fmr1-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-C-4/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 5dpf-fmr1-C-6 | raw_data_qualimapReport | 5dpf-fmr1-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-C-6/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 5dpf-fmr1-V-2 | raw_data_qualimapReport | 5dpf-fmr1-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-V-2/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 5dpf-fmr1-V-1 | raw_data_qualimapReport | 5dpf-fmr1-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-V-1/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 5dpf-fmr1-V-5 | raw_data_qualimapReport | 5dpf-fmr1-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-V-5/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 5dpf-fmr1-V-6 | raw_data_qualimapReport | 5dpf-fmr1-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-V-6/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 5dpf-fmr1-V-3 | raw_data_qualimapReport | 5dpf-fmr1-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-V-3/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 5dpf-fmr1-V-4 | raw_data_qualimapReport | 5dpf-fmr1-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-V-4/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	insert_size_histogram	qualimap | star | bam | 5dpf-AB-V-6 | raw_data_qualimapReport | 5dpf-AB-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-V-6/raw_data_qualimapReport/insert_size_histogram.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 1dpf-AB-C-1 | raw_data_qualimapReport | 1dpf-AB-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-C-1/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 1dpf-AB-C-2 | raw_data_qualimapReport | 1dpf-AB-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-C-2/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 1dpf-AB-V-3 | raw_data_qualimapReport | 1dpf-AB-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-V-3/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 1dpf-AB-C-3 | raw_data_qualimapReport | 1dpf-AB-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-C-3/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 1dpf-AB-C-5 | raw_data_qualimapReport | 1dpf-AB-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-C-5/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 1dpf-AB-V-2 | raw_data_qualimapReport | 1dpf-AB-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-V-2/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 1dpf-AB-C-4 | raw_data_qualimapReport | 1dpf-AB-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-C-4/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 1dpf-AB-V-1 | raw_data_qualimapReport | 1dpf-AB-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-V-1/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 1dpf-AB-C-6 | raw_data_qualimapReport | 1dpf-AB-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-C-6/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 1dpf-AB-V-5 | raw_data_qualimapReport | 1dpf-AB-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-V-5/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 1dpf-AB-V-4 | raw_data_qualimapReport | 1dpf-AB-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-V-4/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 1dpf-AB-V-6 | raw_data_qualimapReport | 1dpf-AB-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-AB-V-6/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 1dpf-fmr1-C-3 | raw_data_qualimapReport | 1dpf-fmr1-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-C-3/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 1dpf-fmr1-C-1B | raw_data_qualimapReport | 1dpf-fmr1-C-1B	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-C-1B/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 1dpf-fmr1-C-2 | raw_data_qualimapReport | 1dpf-fmr1-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-C-2/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 1dpf-fmr1-C-5 | raw_data_qualimapReport | 1dpf-fmr1-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-C-5/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 1dpf-fmr1-C-4 | raw_data_qualimapReport | 1dpf-fmr1-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-C-4/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 1dpf-fmr1-C-6 | raw_data_qualimapReport | 1dpf-fmr1-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-C-6/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 1dpf-fmr1-V-2 | raw_data_qualimapReport | 1dpf-fmr1-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-V-2/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 1dpf-fmr1-V-1 | raw_data_qualimapReport | 1dpf-fmr1-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-V-1/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 1dpf-fmr1-V-3_S1_L001 | raw_data_qualimapReport | 1dpf-fmr1-V-3_S1_L001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-V-3_S1_L001/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 1dpf-fmr1-V-6 | raw_data_qualimapReport | 1dpf-fmr1-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-V-6/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 1dpf-fmr1-V-4 | raw_data_qualimapReport | 1dpf-fmr1-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-V-4/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 1dpf-fmr1-V-5 | raw_data_qualimapReport | 1dpf-fmr1-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/1dpf-fmr1-V-5/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 2dpf-AB-C-1 | raw_data_qualimapReport | 2dpf-AB-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-C-1/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 2dpf-AB-C-2 | raw_data_qualimapReport | 2dpf-AB-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-C-2/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 2dpf-AB-C-4 | raw_data_qualimapReport | 2dpf-AB-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-C-4/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 2dpf-AB-C-3 | raw_data_qualimapReport | 2dpf-AB-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-C-3/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 2dpf-AB-C-5 | raw_data_qualimapReport | 2dpf-AB-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-C-5/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 2dpf-AB-C-6 | raw_data_qualimapReport | 2dpf-AB-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-C-6/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 2dpf-AB-V-3 | raw_data_qualimapReport | 2dpf-AB-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-V-3/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 2dpf-AB-V-1 | raw_data_qualimapReport | 2dpf-AB-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-V-1/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 2dpf-AB-V-2 | raw_data_qualimapReport | 2dpf-AB-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-V-2/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 2dpf-AB-V-4 | raw_data_qualimapReport | 2dpf-AB-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-V-4/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 2dpf-AB-V-5 | raw_data_qualimapReport | 2dpf-AB-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-V-5/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 2dpf-AB-V-6 | raw_data_qualimapReport | 2dpf-AB-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-AB-V-6/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 2dpf-fmr1-C-2 | raw_data_qualimapReport | 2dpf-fmr1-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-C-2/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 2dpf-fmr1-C-1 | raw_data_qualimapReport | 2dpf-fmr1-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-C-1/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 2dpf-fmr1-C-4 | raw_data_qualimapReport | 2dpf-fmr1-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-C-4/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 2dpf-fmr1-C-3 | raw_data_qualimapReport | 2dpf-fmr1-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-C-3/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 2dpf-fmr1-C-5 | raw_data_qualimapReport | 2dpf-fmr1-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-C-5/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 2dpf-fmr1-C-6 | raw_data_qualimapReport | 2dpf-fmr1-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-C-6/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 2dpf-fmr1-V-2 | raw_data_qualimapReport | 2dpf-fmr1-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-V-2/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 2dpf-fmr1-V-1 | raw_data_qualimapReport | 2dpf-fmr1-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-V-1/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 2dpf-fmr1-V-4 | raw_data_qualimapReport | 2dpf-fmr1-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-V-4/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 2dpf-fmr1-V-6 | raw_data_qualimapReport | 2dpf-fmr1-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-V-6/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 2dpf-fmr1-V-5 | raw_data_qualimapReport | 2dpf-fmr1-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-V-5/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 2dpf-fmr1-V-3 | raw_data_qualimapReport | 2dpf-fmr1-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/2dpf-fmr1-V-3/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 3dpf-AB-C-1 | raw_data_qualimapReport | 3dpf-AB-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-C-1/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 3dpf-AB-C-2 | raw_data_qualimapReport | 3dpf-AB-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-C-2/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 3dpf-AB-C-3 | raw_data_qualimapReport | 3dpf-AB-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-C-3/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 3dpf-AB-C-4 | raw_data_qualimapReport | 3dpf-AB-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-C-4/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 3dpf-AB-C-6 | raw_data_qualimapReport | 3dpf-AB-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-C-6/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 3dpf-AB-V-1 | raw_data_qualimapReport | 3dpf-AB-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-V-1/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 3dpf-AB-C-5 | raw_data_qualimapReport | 3dpf-AB-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-C-5/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 3dpf-AB-V-3 | raw_data_qualimapReport | 3dpf-AB-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-V-3/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 3dpf-AB-V-2 | raw_data_qualimapReport | 3dpf-AB-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-V-2/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 3dpf-AB-V-4 | raw_data_qualimapReport | 3dpf-AB-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-V-4/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 3dpf-fmr1-C-1 | raw_data_qualimapReport | 3dpf-fmr1-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-C-1/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 3dpf-fmr1-C-2 | raw_data_qualimapReport | 3dpf-fmr1-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-C-2/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 3dpf-AB-V-6 | raw_data_qualimapReport | 3dpf-AB-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-V-6/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 3dpf-AB-V-5 | raw_data_qualimapReport | 3dpf-AB-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-AB-V-5/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 3dpf-fmr1-C-6 | raw_data_qualimapReport | 3dpf-fmr1-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-C-6/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 3dpf-fmr1-C-5 | raw_data_qualimapReport | 3dpf-fmr1-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-C-5/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 3dpf-fmr1-C-4 | raw_data_qualimapReport | 3dpf-fmr1-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-C-4/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 3dpf-fmr1-C-3 | raw_data_qualimapReport | 3dpf-fmr1-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-C-3/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 3dpf-fmr1-V-1 | raw_data_qualimapReport | 3dpf-fmr1-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-V-1/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 3dpf-fmr1-V-2 | raw_data_qualimapReport | 3dpf-fmr1-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-V-2/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 3dpf-fmr1-V-3 | raw_data_qualimapReport | 3dpf-fmr1-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-V-3/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 3dpf-fmr1-V-4 | raw_data_qualimapReport | 3dpf-fmr1-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-V-4/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 5dpf-AB-C-2 | raw_data_qualimapReport | 5dpf-AB-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-C-2/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 3dpf-fmr1-V-5 | raw_data_qualimapReport | 3dpf-fmr1-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-V-5/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 3dpf-fmr1-V-6 | raw_data_qualimapReport | 3dpf-fmr1-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/3dpf-fmr1-V-6/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 5dpf-AB-C-1 | raw_data_qualimapReport | 5dpf-AB-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-C-1/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 5dpf-AB-C-3 | raw_data_qualimapReport | 5dpf-AB-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-C-3/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 5dpf-AB-C-4 | raw_data_qualimapReport | 5dpf-AB-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-C-4/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 5dpf-AB-C-5 | raw_data_qualimapReport | 5dpf-AB-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-C-5/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 5dpf-AB-C-6 | raw_data_qualimapReport | 5dpf-AB-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-C-6/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 5dpf-AB-V-1 | raw_data_qualimapReport | 5dpf-AB-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-V-1/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 5dpf-AB-V-4 | raw_data_qualimapReport | 5dpf-AB-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-V-4/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 5dpf-AB-V-3 | raw_data_qualimapReport | 5dpf-AB-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-V-3/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 5dpf-AB-V-2 | raw_data_qualimapReport | 5dpf-AB-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-V-2/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 5dpf-AB-V-5 | raw_data_qualimapReport | 5dpf-AB-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-V-5/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 5dpf-fmr1-C-2 | raw_data_qualimapReport | 5dpf-fmr1-C-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-C-2/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 5dpf-fmr1-C-3 | raw_data_qualimapReport | 5dpf-fmr1-C-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-C-3/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 5dpf-fmr1-C-1 | raw_data_qualimapReport | 5dpf-fmr1-C-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-C-1/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 5dpf-fmr1-C-5 | raw_data_qualimapReport | 5dpf-fmr1-C-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-C-5/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 5dpf-fmr1-C-4 | raw_data_qualimapReport | 5dpf-fmr1-C-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-C-4/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 5dpf-fmr1-C-6 | raw_data_qualimapReport | 5dpf-fmr1-C-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-C-6/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 5dpf-fmr1-V-2 | raw_data_qualimapReport | 5dpf-fmr1-V-2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-V-2/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 5dpf-fmr1-V-1 | raw_data_qualimapReport | 5dpf-fmr1-V-1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-V-1/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 5dpf-fmr1-V-5 | raw_data_qualimapReport | 5dpf-fmr1-V-5	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-V-5/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 5dpf-fmr1-V-6 | raw_data_qualimapReport | 5dpf-fmr1-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-V-6/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 5dpf-fmr1-V-3 | raw_data_qualimapReport | 5dpf-fmr1-V-3	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-V-3/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 5dpf-fmr1-V-4 | raw_data_qualimapReport | 5dpf-fmr1-V-4	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-fmr1-V-4/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	mapped_gc_distribution	qualimap | star | bam | 5dpf-AB-V-6 | raw_data_qualimapReport | 5dpf-AB-V-6	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/bam/5dpf-AB-V-6/raw_data_qualimapReport/mapped_reads_gc-content_distribution.txt
+QualiMap	rna_genome_results	qualimap | star | rnaseq |	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/rnaseq/rnaseq_qc_results.txt
+QualiMap	rna_coverage_histogram	qualimap | star | rnaseq | raw_data_qualimapReport | rnaseq	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/qualimap/star/rnaseq/raw_data_qualimapReport/coverage_profile_along_genes_(total).txt
+featureCounts	all_sections	star	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/star_counts.tsv.summary
+Picard	DuplicationMetrics	logs |	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/logs/star_duplicates
+Samtools	flagstat	star_flagstat	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/star_flagstat.txt
+STAR	SummaryLog	alignment | star | first_pass |	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/alignment/star/first_pass/Log.final.out
+STAR	SummaryLog	alignment | star | second_pass |	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/alignment/star/second_pass/Log.final.out
+Cutadapt	all_sections	cutadapt_logs | 1dpf-AB-C-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/1dpf-AB-C-1.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 1dpf-AB-C-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/1dpf-AB-C-2.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 1dpf-AB-C-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/1dpf-AB-C-3.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 1dpf-AB-C-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/1dpf-AB-C-4.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 1dpf-AB-C-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/1dpf-AB-C-5.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 1dpf-AB-C-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/1dpf-AB-C-6.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 1dpf-AB-V-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/1dpf-AB-V-1.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 1dpf-AB-V-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/1dpf-AB-V-2.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 1dpf-AB-V-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/1dpf-AB-V-3.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 1dpf-AB-V-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/1dpf-AB-V-4.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 1dpf-AB-V-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/1dpf-AB-V-5.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 1dpf-AB-V-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/1dpf-AB-V-6.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 1dpf-fmr1-C-1B_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/1dpf-fmr1-C-1B.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 1dpf-fmr1-C-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/1dpf-fmr1-C-2.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 1dpf-fmr1-C-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/1dpf-fmr1-C-3.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 1dpf-fmr1-C-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/1dpf-fmr1-C-4.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 1dpf-fmr1-C-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/1dpf-fmr1-C-5.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 1dpf-fmr1-C-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/1dpf-fmr1-C-6.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 1dpf-fmr1-V-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/1dpf-fmr1-V-1.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 1dpf-fmr1-V-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/1dpf-fmr1-V-2.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 1dpf-fmr1-V-3_S1_L001_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/1dpf-fmr1-V-3_S1_L001.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 1dpf-fmr1-V-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/1dpf-fmr1-V-4.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 1dpf-fmr1-V-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/1dpf-fmr1-V-5.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 1dpf-fmr1-V-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/1dpf-fmr1-V-6.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 2dpf-AB-C-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/2dpf-AB-C-1.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 2dpf-AB-C-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/2dpf-AB-C-2.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 2dpf-AB-C-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/2dpf-AB-C-3.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 2dpf-AB-C-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/2dpf-AB-C-4.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 2dpf-AB-C-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/2dpf-AB-C-5.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 2dpf-AB-C-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/2dpf-AB-C-6.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 2dpf-AB-V-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/2dpf-AB-V-1.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 2dpf-AB-V-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/2dpf-AB-V-2.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 2dpf-AB-V-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/2dpf-AB-V-3.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 2dpf-AB-V-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/2dpf-AB-V-4.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 2dpf-AB-V-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/2dpf-AB-V-5.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 2dpf-AB-V-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/2dpf-AB-V-6.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 2dpf-fmr1-C-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/2dpf-fmr1-C-1.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 2dpf-fmr1-C-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/2dpf-fmr1-C-2.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 2dpf-fmr1-C-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/2dpf-fmr1-C-3.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 2dpf-fmr1-C-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/2dpf-fmr1-C-4.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 2dpf-fmr1-C-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/2dpf-fmr1-C-5.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 2dpf-fmr1-C-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/2dpf-fmr1-C-6.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 2dpf-fmr1-V-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/2dpf-fmr1-V-1.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 2dpf-fmr1-V-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/2dpf-fmr1-V-2.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 2dpf-fmr1-V-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/2dpf-fmr1-V-3.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 2dpf-fmr1-V-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/2dpf-fmr1-V-4.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 2dpf-fmr1-V-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/2dpf-fmr1-V-5.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 2dpf-fmr1-V-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/2dpf-fmr1-V-6.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 3dpf-AB-C-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/3dpf-AB-C-1.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 3dpf-AB-C-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/3dpf-AB-C-2.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 3dpf-AB-C-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/3dpf-AB-C-3.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 3dpf-AB-C-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/3dpf-AB-C-4.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 3dpf-AB-C-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/3dpf-AB-C-5.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 3dpf-AB-C-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/3dpf-AB-C-6.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 3dpf-AB-V-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/3dpf-AB-V-1.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 3dpf-AB-V-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/3dpf-AB-V-2.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 3dpf-AB-V-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/3dpf-AB-V-3.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 3dpf-AB-V-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/3dpf-AB-V-4.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 3dpf-AB-V-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/3dpf-AB-V-5.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 3dpf-AB-V-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/3dpf-AB-V-6.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 3dpf-fmr1-C-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/3dpf-fmr1-C-1.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 3dpf-fmr1-C-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/3dpf-fmr1-C-2.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 3dpf-fmr1-C-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/3dpf-fmr1-C-3.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 3dpf-fmr1-C-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/3dpf-fmr1-C-4.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 3dpf-fmr1-C-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/3dpf-fmr1-C-5.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 3dpf-fmr1-C-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/3dpf-fmr1-C-6.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 3dpf-fmr1-V-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/3dpf-fmr1-V-1.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 3dpf-fmr1-V-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/3dpf-fmr1-V-2.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 3dpf-fmr1-V-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/3dpf-fmr1-V-3.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 3dpf-fmr1-V-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/3dpf-fmr1-V-4.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 3dpf-fmr1-V-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/3dpf-fmr1-V-5.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 3dpf-fmr1-V-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/3dpf-fmr1-V-6.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 5dpf-AB-C-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/5dpf-AB-C-1.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 5dpf-AB-C-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/5dpf-AB-C-2.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 5dpf-AB-C-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/5dpf-AB-C-3.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 5dpf-AB-C-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/5dpf-AB-C-4.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 5dpf-AB-C-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/5dpf-AB-C-5.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 5dpf-AB-C-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/5dpf-AB-C-6.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 5dpf-AB-V-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/5dpf-AB-V-1.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 5dpf-AB-V-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/5dpf-AB-V-2.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 5dpf-AB-V-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/5dpf-AB-V-3.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 5dpf-AB-V-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/5dpf-AB-V-4.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 5dpf-AB-V-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/5dpf-AB-V-5.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 5dpf-AB-V-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/5dpf-AB-V-6.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 5dpf-fmr1-C-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/5dpf-fmr1-C-1.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 5dpf-fmr1-C-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/5dpf-fmr1-C-2.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 5dpf-fmr1-C-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/5dpf-fmr1-C-3.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 5dpf-fmr1-C-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/5dpf-fmr1-C-4.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 5dpf-fmr1-C-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/5dpf-fmr1-C-5.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 5dpf-fmr1-C-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/5dpf-fmr1-C-6.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 5dpf-fmr1-V-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/5dpf-fmr1-V-1.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 5dpf-fmr1-V-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/5dpf-fmr1-V-2.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 5dpf-fmr1-V-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/5dpf-fmr1-V-3.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 5dpf-fmr1-V-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/5dpf-fmr1-V-4.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 5dpf-fmr1-V-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/5dpf-fmr1-V-5.cutadapt.log
+Cutadapt	all_sections	cutadapt_logs | 5dpf-fmr1-V-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/cutadapt_logs/5dpf-fmr1-V-6.cutadapt.log
+FastQC	all_sections	fastqs | qc | 1dpf-AB-C-5_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-AB-C-5_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-AB-C-2_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-AB-C-2_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-AB-C-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-AB-C-5_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-AB-V-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-AB-V-1_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-AB-V-2_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-AB-V-2_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-AB-V-1_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-AB-V-1_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-AB-C-1_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-AB-C-1_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-AB-C-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-AB-C-2_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-AB-V-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-AB-V-2_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-AB-C-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-AB-C-1_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-AB-C-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-AB-C-6_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-AB-C-6_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-AB-C-6_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-AB-C-3_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-AB-C-3_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-AB-C-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-AB-C-3_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-AB-C-4_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-AB-C-4_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-AB-C-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-AB-C-4_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-AB-V-3_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-AB-V-3_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-AB-V-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-AB-V-3_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-AB-V-5_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-AB-V-5_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-AB-V-6_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-AB-V-6_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-AB-V-4_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-AB-V-4_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-AB-V-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-AB-V-5_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-AB-V-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-AB-V-6_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-AB-V-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-AB-V-4_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-fmr1-C-3_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-fmr1-C-3_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-fmr1-C-1B_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-fmr1-C-1B_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-fmr1-C-1B_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-fmr1-C-1B_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-fmr1-C-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-fmr1-C-3_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-fmr1-V-3_S1_L001_I1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-fmr1-V-3_S1_L001_I1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-fmr1-V-3_S1_L001_I2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-fmr1-V-3_S1_L001_I2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-fmr1-C-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-fmr1-C-2_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-fmr1-C-2_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-fmr1-C-2_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-fmr1-C-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-fmr1-C-4_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-fmr1-C-4_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-fmr1-C-4_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-fmr1-C-6_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-fmr1-C-6_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-fmr1-C-5_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-fmr1-C-5_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-fmr1-C-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-fmr1-C-6_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-fmr1-C-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-fmr1-C-5_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-fmr1-V-1_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-fmr1-V-1_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-fmr1-V-3_S1_L001_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-fmr1-V-3_S1_L001_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-fmr1-V-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-fmr1-V-1_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-fmr1-V-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-fmr1-V-2_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-fmr1-V-2_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-fmr1-V-2_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-fmr1-V-3_S1_L001_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-fmr1-V-3_S1_L001_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-fmr1-V-6_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-fmr1-V-6_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-fmr1-V-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-fmr1-V-6_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-fmr1-V-4_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-fmr1-V-4_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-fmr1-V-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-fmr1-V-4_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-fmr1-V-5_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-fmr1-V-5_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 1dpf-fmr1-V-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/1dpf-fmr1-V-5_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-AB-C-2_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-AB-C-2_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-AB-C-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-AB-C-2_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-AB-C-1_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-AB-C-1_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-AB-C-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-AB-C-1_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-AB-C-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-AB-C-5_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-AB-C-5_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-AB-C-5_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-AB-C-4_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-AB-C-4_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-AB-C-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-AB-C-4_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-AB-C-3_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-AB-C-3_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-AB-C-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-AB-C-3_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-AB-C-6_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-AB-C-6_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-AB-C-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-AB-C-6_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-AB-V-2_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-AB-V-2_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-AB-V-1_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-AB-V-1_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-AB-V-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-AB-V-1_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-AB-V-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-AB-V-2_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-AB-V-3_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-AB-V-3_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-AB-V-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-AB-V-3_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-AB-V-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-AB-V-4_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-AB-V-5_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-AB-V-5_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-AB-V-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-AB-V-5_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-AB-V-4_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-AB-V-4_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-AB-V-6_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-AB-V-6_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-AB-V-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-AB-V-6_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-fmr1-C-1_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-fmr1-C-1_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-fmr1-C-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-fmr1-C-1_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-fmr1-C-2_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-fmr1-C-2_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-fmr1-C-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-fmr1-C-2_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-fmr1-C-3_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-fmr1-C-3_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-fmr1-C-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-fmr1-C-3_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-fmr1-C-4_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-fmr1-C-4_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-fmr1-C-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-fmr1-C-4_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-fmr1-C-5_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-fmr1-C-5_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-fmr1-C-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-fmr1-C-5_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-fmr1-C-6_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-fmr1-C-6_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-fmr1-C-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-fmr1-C-6_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-fmr1-V-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-fmr1-V-1_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-fmr1-V-1_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-fmr1-V-1_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-fmr1-V-2_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-fmr1-V-2_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-fmr1-V-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-fmr1-V-2_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-fmr1-V-3_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-fmr1-V-3_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-fmr1-V-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-fmr1-V-5_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-fmr1-V-5_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-fmr1-V-5_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-fmr1-V-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-fmr1-V-3_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-fmr1-V-4_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-fmr1-V-4_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-fmr1-V-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-fmr1-V-4_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-fmr1-V-6_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-fmr1-V-6_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 2dpf-fmr1-V-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/2dpf-fmr1-V-6_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-AB-C-1_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-AB-C-1_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-AB-C-2_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-AB-C-2_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-AB-C-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-AB-C-1_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-AB-C-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-AB-C-2_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-AB-C-4_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-AB-C-4_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-AB-C-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-AB-C-4_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-AB-C-3_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-AB-C-3_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-AB-C-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-AB-C-3_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-AB-C-6_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-AB-C-6_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-AB-C-5_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-AB-C-5_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-AB-C-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-AB-C-6_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-AB-C-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-AB-C-5_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-AB-V-1_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-AB-V-1_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-AB-V-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-AB-V-1_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-AB-V-2_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-AB-V-2_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-AB-V-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-AB-V-2_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-AB-V-3_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-AB-V-3_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-AB-V-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-AB-V-3_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-AB-V-4_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-AB-V-4_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-AB-V-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-AB-V-4_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-AB-V-5_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-AB-V-5_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-AB-V-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-AB-V-5_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-fmr1-C-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-fmr1-C-2_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-fmr1-C-2_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-fmr1-C-2_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-AB-V-6_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-AB-V-6_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-fmr1-C-1_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-fmr1-C-1_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-fmr1-C-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-fmr1-C-1_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-AB-V-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-AB-V-6_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-fmr1-C-3_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-fmr1-C-3_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-fmr1-C-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-fmr1-C-4_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-fmr1-C-4_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-fmr1-C-4_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-fmr1-C-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-fmr1-C-3_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-fmr1-C-5_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-fmr1-C-5_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-fmr1-C-6_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-fmr1-C-6_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-fmr1-C-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-fmr1-C-6_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-fmr1-V-1_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-fmr1-V-1_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-fmr1-C-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-fmr1-C-5_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-fmr1-V-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-fmr1-V-1_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-fmr1-V-2_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-fmr1-V-2_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-fmr1-V-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-fmr1-V-4_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-fmr1-V-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-fmr1-V-2_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-fmr1-V-3_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-fmr1-V-3_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-fmr1-V-4_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-fmr1-V-4_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-fmr1-V-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-fmr1-V-3_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-fmr1-V-5_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-fmr1-V-5_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-fmr1-V-6_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-fmr1-V-6_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-fmr1-V-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-fmr1-V-5_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 3dpf-fmr1-V-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/3dpf-fmr1-V-6_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-AB-C-2_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-AB-C-2_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-AB-C-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-AB-C-2_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-AB-C-1_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-AB-C-1_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-AB-C-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-AB-C-1_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-AB-C-3_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-AB-C-3_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-AB-C-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-AB-C-3_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-AB-C-5_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-AB-C-5_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-AB-C-6_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-AB-C-6_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-AB-C-4_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-AB-C-4_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-AB-C-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-AB-C-5_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-AB-C-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-AB-C-4_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-AB-C-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-AB-C-6_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-AB-V-1_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-AB-V-1_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-AB-V-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-AB-V-2_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-AB-V-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-AB-V-1_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-AB-V-2_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-AB-V-2_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-AB-V-3_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-AB-V-3_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-AB-V-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-AB-V-3_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-AB-V-4_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-AB-V-4_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-AB-V-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-AB-V-4_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-AB-V-5_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-AB-V-5_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-AB-V-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-AB-V-5_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-fmr1-C-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-fmr1-C-1_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-fmr1-C-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-fmr1-C-2_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-fmr1-C-1_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-fmr1-C-1_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-fmr1-C-2_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-fmr1-C-2_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-fmr1-C-3_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-fmr1-C-3_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-fmr1-C-4_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-fmr1-C-4_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-fmr1-C-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-fmr1-C-3_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-fmr1-C-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-fmr1-C-4_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-fmr1-C-6_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-fmr1-C-6_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-fmr1-C-5_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-fmr1-C-5_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-fmr1-C-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-fmr1-C-5_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-fmr1-C-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-fmr1-C-6_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-fmr1-V-1_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-fmr1-V-1_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-fmr1-V-1_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-fmr1-V-1_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-fmr1-V-2_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-fmr1-V-2_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-fmr1-V-2_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-fmr1-V-2_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-fmr1-V-5_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-fmr1-V-5_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-fmr1-V-3_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-fmr1-V-3_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-fmr1-V-4_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-fmr1-V-4_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-fmr1-V-3_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-fmr1-V-3_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-fmr1-V-5_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-fmr1-V-5_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-fmr1-V-4_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-fmr1-V-4_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-fmr1-V-6_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-fmr1-V-6_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-fmr1-V-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-fmr1-V-6_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-AB-V-6_R1_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-AB-V-6_R1_001_fastqc.zip
+FastQC	all_sections	fastqs | qc | 5dpf-AB-V-6_R2_001	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/qc/5dpf-AB-V-6_R2_001_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-AB-V-3_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-AB-V-3_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-AB-V-3_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-AB-V-3_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-AB-C-1_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-AB-C-1_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-AB-C-1_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-AB-C-1_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-AB-C-5_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-AB-C-5_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-AB-C-2_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-AB-C-2_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-AB-C-5_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-AB-C-5_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-AB-V-5_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-AB-V-5_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-AB-C-2_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-AB-C-2_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-AB-V-5_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-AB-V-5_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-AB-V-1_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-AB-V-1_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-fmr1-C-3_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-fmr1-C-3_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-AB-V-6_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-AB-V-6_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-fmr1-C-3_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-fmr1-C-3_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-AB-V-6_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-AB-V-6_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-AB-V-1_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-AB-V-1_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-AB-V-2_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-AB-V-2_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-AB-V-2_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-AB-V-2_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-AB-C-3_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-AB-C-3_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-fmr1-C-1B_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-fmr1-C-1B_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-AB-V-4_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-AB-V-4_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-AB-V-4_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-AB-V-4_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-AB-C-6_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-AB-C-6_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-fmr1-C-1B_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-fmr1-C-1B_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-AB-C-6_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-AB-C-6_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-AB-C-3_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-AB-C-3_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-fmr1-C-4_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-fmr1-C-4_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-AB-C-4_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-AB-C-4_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-fmr1-C-4_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-fmr1-C-4_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-AB-C-4_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-AB-C-4_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-fmr1-C-2_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-fmr1-C-2_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-fmr1-C-2_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-fmr1-C-2_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-fmr1-C-6_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-fmr1-C-6_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-fmr1-C-6_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-fmr1-C-6_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-fmr1-C-5_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-fmr1-C-5_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-fmr1-C-5_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-fmr1-C-5_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-fmr1-V-6_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-fmr1-V-6_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-fmr1-V-6_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-fmr1-V-6_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-fmr1-V-1_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-fmr1-V-1_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-fmr1-V-3_S1_L001_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-fmr1-V-3_S1_L001_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-fmr1-V-3_S1_L001_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-fmr1-V-3_S1_L001_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-fmr1-V-1_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-fmr1-V-1_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-fmr1-V-2_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-fmr1-V-2_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-fmr1-V-5_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-fmr1-V-5_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-fmr1-V-5_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-fmr1-V-5_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-fmr1-V-4_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-fmr1-V-4_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-fmr1-V-2_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-fmr1-V-2_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 1dpf-fmr1-V-4_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/1dpf-fmr1-V-4_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-AB-C-5_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-AB-C-5_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-AB-C-1_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-AB-C-1_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-AB-C-5_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-AB-C-5_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-AB-C-4_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-AB-C-4_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-AB-C-4_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-AB-C-4_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-AB-C-2_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-AB-C-2_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-AB-C-2_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-AB-C-2_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-AB-C-6_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-AB-C-6_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-AB-C-1_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-AB-C-1_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-AB-C-3_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-AB-C-3_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-AB-C-3_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-AB-C-3_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-AB-C-6_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-AB-C-6_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-AB-V-2_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-AB-V-2_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-AB-V-2_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-AB-V-2_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-AB-V-1_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-AB-V-1_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-AB-V-1_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-AB-V-1_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-AB-V-3_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-AB-V-3_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-AB-V-3_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-AB-V-3_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-AB-V-4_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-AB-V-4_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-AB-V-4_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-AB-V-4_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-AB-V-5_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-AB-V-5_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-AB-V-5_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-AB-V-5_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-AB-V-6_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-AB-V-6_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-AB-V-6_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-AB-V-6_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-fmr1-C-3_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-fmr1-C-3_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-fmr1-C-3_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-fmr1-C-3_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-fmr1-C-5_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-fmr1-C-5_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-fmr1-C-4_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-fmr1-C-4_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-fmr1-C-5_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-fmr1-C-5_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-fmr1-C-1_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-fmr1-C-1_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-fmr1-C-6_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-fmr1-C-6_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-fmr1-C-2_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-fmr1-C-2_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-fmr1-C-6_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-fmr1-C-6_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-fmr1-C-4_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-fmr1-C-4_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-fmr1-C-2_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-fmr1-C-2_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-fmr1-C-1_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-fmr1-C-1_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-fmr1-V-2_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-fmr1-V-2_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-fmr1-V-2_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-fmr1-V-2_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-fmr1-V-3_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-fmr1-V-3_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-fmr1-V-3_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-fmr1-V-3_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-fmr1-V-4_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-fmr1-V-4_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-fmr1-V-4_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-fmr1-V-4_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-fmr1-V-5_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-fmr1-V-5_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-fmr1-V-5_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-fmr1-V-5_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-fmr1-V-1_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-fmr1-V-1_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-fmr1-V-1_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-fmr1-V-1_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-fmr1-V-6_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-fmr1-V-6_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 2dpf-fmr1-V-6_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/2dpf-fmr1-V-6_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-AB-C-2_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-AB-C-2_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-AB-C-1_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-AB-C-1_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-AB-C-1_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-AB-C-1_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-AB-C-2_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-AB-C-2_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-AB-C-3_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-AB-C-3_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-AB-C-3_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-AB-C-3_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-AB-C-4_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-AB-C-4_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-AB-C-4_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-AB-C-4_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-AB-C-5_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-AB-C-5_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-AB-C-5_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-AB-C-5_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-AB-C-6_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-AB-C-6_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-AB-C-6_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-AB-C-6_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-fmr1-C-2_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-fmr1-C-2_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-AB-V-5_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-AB-V-5_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-fmr1-C-2_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-fmr1-C-2_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-AB-V-5_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-AB-V-5_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-AB-V-1_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-AB-V-1_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-AB-V-1_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-AB-V-1_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-fmr1-C-1_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-fmr1-C-1_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-AB-V-4_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-AB-V-4_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-AB-V-3_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-AB-V-3_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-fmr1-C-1_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-fmr1-C-1_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-AB-V-4_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-AB-V-4_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-AB-V-2_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-AB-V-2_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-AB-V-2_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-AB-V-2_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-AB-V-6_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-AB-V-6_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-AB-V-6_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-AB-V-6_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-AB-V-3_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-AB-V-3_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-fmr1-C-4_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-fmr1-C-4_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-fmr1-C-4_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-fmr1-C-4_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-fmr1-C-3_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-fmr1-C-3_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-fmr1-C-3_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-fmr1-C-3_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-fmr1-C-6_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-fmr1-C-6_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-fmr1-C-5_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-fmr1-C-5_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-fmr1-C-5_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-fmr1-C-5_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-fmr1-C-6_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-fmr1-C-6_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-fmr1-V-1_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-fmr1-V-1_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-fmr1-V-1_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-fmr1-V-1_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-fmr1-V-2_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-fmr1-V-2_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-fmr1-V-2_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-fmr1-V-2_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-fmr1-V-4_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-fmr1-V-4_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-fmr1-V-3_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-fmr1-V-3_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-fmr1-V-3_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-fmr1-V-3_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-AB-C-2_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-AB-C-2_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-AB-C-2_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-AB-C-2_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-fmr1-V-4_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-fmr1-V-4_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-fmr1-V-6_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-fmr1-V-6_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-fmr1-V-5_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-fmr1-V-5_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-fmr1-V-6_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-fmr1-V-6_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 3dpf-fmr1-V-5_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/3dpf-fmr1-V-5_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-AB-C-6_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-AB-C-6_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-AB-C-5_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-AB-C-5_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-AB-C-6_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-AB-C-6_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-AB-C-1_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-AB-C-1_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-AB-C-4_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-AB-C-4_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-AB-C-3_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-AB-C-3_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-AB-C-5_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-AB-C-5_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-AB-C-3_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-AB-C-3_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-AB-C-1_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-AB-C-1_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-AB-C-4_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-AB-C-4_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-AB-V-1_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-AB-V-1_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-AB-V-1_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-AB-V-1_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-AB-V-2_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-AB-V-2_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-AB-V-2_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-AB-V-2_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-AB-V-3_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-AB-V-3_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-AB-V-4_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-AB-V-4_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-AB-V-3_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-AB-V-3_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-AB-V-4_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-AB-V-4_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-AB-V-5_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-AB-V-5_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-AB-V-5_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-AB-V-5_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-fmr1-C-3_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-fmr1-C-3_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-fmr1-C-3_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-fmr1-C-3_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-fmr1-C-4_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-fmr1-C-4_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-fmr1-C-4_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-fmr1-C-4_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-fmr1-C-1_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-fmr1-C-1_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-fmr1-C-2_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-fmr1-C-2_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-fmr1-C-1_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-fmr1-C-1_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-fmr1-C-2_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-fmr1-C-2_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-fmr1-V-2_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-fmr1-V-2_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-fmr1-V-2_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-fmr1-V-2_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-fmr1-C-5_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-fmr1-C-5_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-fmr1-C-6_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-fmr1-C-6_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-fmr1-C-6_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-fmr1-C-6_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-fmr1-C-5_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-fmr1-C-5_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-fmr1-V-4_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-fmr1-V-4_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-fmr1-V-4_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-fmr1-V-4_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-fmr1-V-1_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-fmr1-V-1_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-fmr1-V-5_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-fmr1-V-5_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-fmr1-V-1_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-fmr1-V-1_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-fmr1-V-5_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-fmr1-V-5_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-fmr1-V-3_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-fmr1-V-3_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-fmr1-V-3_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-fmr1-V-3_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-fmr1-V-6_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-fmr1-V-6_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-fmr1-V-6_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-fmr1-V-6_R2_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-AB-V-6_R1	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-AB-V-6_R1_trimmed_fastqc.zip
+FastQC	all_sections	fastqs | trimmed | qc | 5dpf-AB-V-6_R2	/data/users/hayess7114/BIOL-343-Final-Analysis-Project-/fastqs/trimmed/qc/5dpf-AB-V-6_R2_trimmed_fastqc.zip

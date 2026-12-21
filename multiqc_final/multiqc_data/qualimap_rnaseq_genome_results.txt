@@ -1,0 +1,2 @@
+Sample	bam_file	reads_aligned_exonic	reads_aligned_intronic	non_unique_alignments	total_alignments	reads_aligned_overlapping_exon	not_aligned	reads_aligned_intergenic	reads_aligned	ambiguous_alignments	5_3_bias	reads_aligned_genes
+qualimap | star | rnaseq |	/network/scratch/job_447559/Aligned.namesorted.bam	2002259874.0	2017748724.0	1211462549.0	5530533095.0	170759318.0	786241574.0	267293950.0	2311171183.0	31767998.0	1.88	2002259874.0

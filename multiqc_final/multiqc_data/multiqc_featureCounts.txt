@@ -1,0 +1,2 @@
+Sample	Unassigned_Singleton	Unassigned_Chimera	Unassigned_FragmentLength	Unassigned_NoFeatures	Unassigned_Ambiguity	Unassigned_MappingQuality	Unassigned_Unmapped	Unassigned_Duplicate	Unassigned_NonSplit	Unassigned_Overlapping_Length	Total	Unassigned_Secondary	Unassigned_Read_Type	percent_assigned	Unassigned_MultiMapping	Assigned
+star	0	0	0	10723785	58633	0	2935608	4705918	0	0	32401143	0	0	27.560058606574465	5047425	8929774

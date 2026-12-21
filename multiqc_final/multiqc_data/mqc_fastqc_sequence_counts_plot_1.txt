@@ -1,0 +1,387 @@
+Sample	Unique Reads	Duplicate Reads
+fastqs | qc | 1dpf-AB-C-1_R1_001	13878994.0	14551631.0
+fastqs | qc | 1dpf-AB-C-1_R2_001	16026885.0	12403740.0
+fastqs | qc | 1dpf-AB-C-2_R1_001	6662422.0	19398557.0
+fastqs | qc | 1dpf-AB-C-2_R2_001	7515133.0	18545846.0
+fastqs | qc | 1dpf-AB-C-3_R1_001	14323851.0	14319572.0
+fastqs | qc | 1dpf-AB-C-3_R2_001	16668606.0	11974817.0
+fastqs | qc | 1dpf-AB-C-4_R1_001	15058876.0	15323128.0
+fastqs | qc | 1dpf-AB-C-4_R2_001	17423623.0	12958381.0
+fastqs | qc | 1dpf-AB-C-5_R1_001	12245679.0	12703195.0
+fastqs | qc | 1dpf-AB-C-5_R2_001	14084665.0	10864209.0
+fastqs | qc | 1dpf-AB-C-6_R1_001	15682360.0	12593111.0
+fastqs | qc | 1dpf-AB-C-6_R2_001	17980734.0	10294737.0
+fastqs | qc | 1dpf-AB-V-1_R1_001	12547911.0	13500157.0
+fastqs | qc | 1dpf-AB-V-1_R2_001	14485783.0	11562285.0
+fastqs | qc | 1dpf-AB-V-2_R1_001	13118772.0	12838339.0
+fastqs | qc | 1dpf-AB-V-2_R2_001	15112040.0	10845071.0
+fastqs | qc | 1dpf-AB-V-3_R1_001	8506424.0	12778941.0
+fastqs | qc | 1dpf-AB-V-3_R2_001	9678182.0	11607183.0
+fastqs | qc | 1dpf-AB-V-4_R1_001	13645881.0	13661647.0
+fastqs | qc | 1dpf-AB-V-4_R2_001	15739192.0	11568336.0
+fastqs | qc | 1dpf-AB-V-5_R1_001	11458910.0	13815348.0
+fastqs | qc | 1dpf-AB-V-5_R2_001	13159384.0	12114874.0
+fastqs | qc | 1dpf-AB-V-6_R1_001	12891970.0	12566797.0
+fastqs | qc | 1dpf-AB-V-6_R2_001	14891737.0	10567030.0
+fastqs | qc | 1dpf-fmr1-C-1B_R1_001	12828434.0	13995722.0
+fastqs | qc | 1dpf-fmr1-C-1B_R2_001	14837827.0	11986329.0
+fastqs | qc | 1dpf-fmr1-C-2_R1_001	14058349.0	16283525.0
+fastqs | qc | 1dpf-fmr1-C-2_R2_001	16393629.0	13948245.0
+fastqs | qc | 1dpf-fmr1-C-3_R1_001	12125362.0	12579359.0
+fastqs | qc | 1dpf-fmr1-C-3_R2_001	14004701.0	10700020.0
+fastqs | qc | 1dpf-fmr1-C-4_R1_001	14319749.0	14245999.0
+fastqs | qc | 1dpf-fmr1-C-4_R2_001	16687856.0	11877892.0
+fastqs | qc | 1dpf-fmr1-C-5_R1_001	13424235.0	13777333.0
+fastqs | qc | 1dpf-fmr1-C-5_R2_001	15536833.0	11664735.0
+fastqs | qc | 1dpf-fmr1-C-6_R1_001	9854623.0	10132218.0
+fastqs | qc | 1dpf-fmr1-C-6_R2_001	11265413.0	8721428.0
+fastqs | qc | 1dpf-fmr1-V-1_R1_001	13837559.0	13241887.0
+fastqs | qc | 1dpf-fmr1-V-1_R2_001	16141407.0	10938039.0
+fastqs | qc | 1dpf-fmr1-V-2_R1_001	14485398.0	13944664.0
+fastqs | qc | 1dpf-fmr1-V-2_R2_001	16788055.0	11642007.0
+fastqs | qc | 1dpf-fmr1-V-3_S1_L001_I1_001	29.0	25359221.0
+fastqs | qc | 1dpf-fmr1-V-3_S1_L001_I2_001	33.0	25359217.0
+fastqs | qc | 1dpf-fmr1-V-3_S1_L001_R1_001	12745099.0	12614151.0
+fastqs | qc | 1dpf-fmr1-V-3_S1_L001_R2_001	14755968.0	10603282.0
+fastqs | qc | 1dpf-fmr1-V-4_R1_001	13438664.0	14278052.0
+fastqs | qc | 1dpf-fmr1-V-4_R2_001	15513652.0	12203064.0
+fastqs | qc | 1dpf-fmr1-V-5_R1_001	13007248.0	14108836.0
+fastqs | qc | 1dpf-fmr1-V-5_R2_001	14988191.0	12127893.0
+fastqs | qc | 1dpf-fmr1-V-6_R1_001	11565933.0	12661037.0
+fastqs | qc | 1dpf-fmr1-V-6_R2_001	13297887.0	10929083.0
+fastqs | qc | 2dpf-AB-C-1_R1_001	14531663.0	13279732.0
+fastqs | qc | 2dpf-AB-C-1_R2_001	16692285.0	11119110.0
+fastqs | qc | 2dpf-AB-C-2_R1_001	13581061.0	13916524.0
+fastqs | qc | 2dpf-AB-C-2_R2_001	15523695.0	11973890.0
+fastqs | qc | 2dpf-AB-C-3_R1_001	14748749.0	13421856.0
+fastqs | qc | 2dpf-AB-C-3_R2_001	16916676.0	11253929.0
+fastqs | qc | 2dpf-AB-C-4_R1_001	14072266.0	11514989.0
+fastqs | qc | 2dpf-AB-C-4_R2_001	16109753.0	9477502.0
+fastqs | qc | 2dpf-AB-C-5_R1_001	12161129.0	12652974.0
+fastqs | qc | 2dpf-AB-C-5_R2_001	13970910.0	10843193.0
+fastqs | qc | 2dpf-AB-C-6_R1_001	13199723.0	12667997.0
+fastqs | qc | 2dpf-AB-C-6_R2_001	15226407.0	10641313.0
+fastqs | qc | 2dpf-AB-V-1_R1_001	15698877.0	13811093.0
+fastqs | qc | 2dpf-AB-V-1_R2_001	18067048.0	11442922.0
+fastqs | qc | 2dpf-AB-V-2_R1_001	15088562.0	13050969.0
+fastqs | qc | 2dpf-AB-V-2_R2_001	17423098.0	10716433.0
+fastqs | qc | 2dpf-AB-V-3_R1_001	14599054.0	11665968.0
+fastqs | qc | 2dpf-AB-V-3_R2_001	16684317.0	9580705.0
+fastqs | qc | 2dpf-AB-V-4_R1_001	15151881.0	13092204.0
+fastqs | qc | 2dpf-AB-V-4_R2_001	17396829.0	10847256.0
+fastqs | qc | 2dpf-AB-V-5_R1_001	12276384.0	10954461.0
+fastqs | qc | 2dpf-AB-V-5_R2_001	13949269.0	9281576.0
+fastqs | qc | 2dpf-AB-V-6_R1_001	14663570.0	13492457.0
+fastqs | qc | 2dpf-AB-V-6_R2_001	16803409.0	11352618.0
+fastqs | qc | 2dpf-fmr1-C-1_R1_001	16176067.0	15390006.0
+fastqs | qc | 2dpf-fmr1-C-1_R2_001	18868962.0	12697111.0
+fastqs | qc | 2dpf-fmr1-C-2_R1_001	15716865.0	14607462.0
+fastqs | qc | 2dpf-fmr1-C-2_R2_001	18207489.0	12116838.0
+fastqs | qc | 2dpf-fmr1-C-3_R1_001	14115871.0	13083599.0
+fastqs | qc | 2dpf-fmr1-C-3_R2_001	16354846.0	10844624.0
+fastqs | qc | 2dpf-fmr1-C-4_R1_001	15998431.0	13455495.0
+fastqs | qc | 2dpf-fmr1-C-4_R2_001	18517600.0	10936326.0
+fastqs | qc | 2dpf-fmr1-C-5_R1_001	14323139.0	12934227.0
+fastqs | qc | 2dpf-fmr1-C-5_R2_001	16643935.0	10613431.0
+fastqs | qc | 2dpf-fmr1-C-6_R1_001	14404889.0	13313112.0
+fastqs | qc | 2dpf-fmr1-C-6_R2_001	16588111.0	11129890.0
+fastqs | qc | 2dpf-fmr1-V-1_R1_001	16369391.0	16497778.0
+fastqs | qc | 2dpf-fmr1-V-1_R2_001	19046175.0	13820994.0
+fastqs | qc | 2dpf-fmr1-V-2_R1_001	14864213.0	13069069.0
+fastqs | qc | 2dpf-fmr1-V-2_R2_001	17244596.0	10688686.0
+fastqs | qc | 2dpf-fmr1-V-3_R1_001	14688688.0	13242354.0
+fastqs | qc | 2dpf-fmr1-V-3_R2_001	17054708.0	10876334.0
+fastqs | qc | 2dpf-fmr1-V-4_R1_001	15257626.0	12971561.0
+fastqs | qc | 2dpf-fmr1-V-4_R2_001	17660602.0	10568585.0
+fastqs | qc | 2dpf-fmr1-V-5_R1_001	14044837.0	12142620.0
+fastqs | qc | 2dpf-fmr1-V-5_R2_001	16102581.0	10084876.0
+fastqs | qc | 2dpf-fmr1-V-6_R1_001	15218837.0	13890037.0
+fastqs | qc | 2dpf-fmr1-V-6_R2_001	17566015.0	11542859.0
+fastqs | qc | 3dpf-AB-C-1_R1_001	16300298.0	12983632.0
+fastqs | qc | 3dpf-AB-C-1_R2_001	18767960.0	10515970.0
+fastqs | qc | 3dpf-AB-C-2_R1_001	15156977.0	12514848.0
+fastqs | qc | 3dpf-AB-C-2_R2_001	17426844.0	10244981.0
+fastqs | qc | 3dpf-AB-C-3_R1_001	16625177.0	13118364.0
+fastqs | qc | 3dpf-AB-C-3_R2_001	19118574.0	10624967.0
+fastqs | qc | 3dpf-AB-C-4_R1_001	12390903.0	12550378.0
+fastqs | qc | 3dpf-AB-C-4_R2_001	14095049.0	10846232.0
+fastqs | qc | 3dpf-AB-C-5_R1_001	14206669.0	11616938.0
+fastqs | qc | 3dpf-AB-C-5_R2_001	16359570.0	9464037.0
+fastqs | qc | 3dpf-AB-C-6_R1_001	17335592.0	8261177.0
+fastqs | qc | 3dpf-AB-C-6_R2_001	18644106.0	6952663.0
+fastqs | qc | 3dpf-AB-V-1_R1_001	15527988.0	12381598.0
+fastqs | qc | 3dpf-AB-V-1_R2_001	17941458.0	9968128.0
+fastqs | qc | 3dpf-AB-V-2_R1_001	16320978.0	12789462.0
+fastqs | qc | 3dpf-AB-V-2_R2_001	18746770.0	10363670.0
+fastqs | qc | 3dpf-AB-V-3_R1_001	16446694.0	12305562.0
+fastqs | qc | 3dpf-AB-V-3_R2_001	18980002.0	9772254.0
+fastqs | qc | 3dpf-AB-V-4_R1_001	15450372.0	12408214.0
+fastqs | qc | 3dpf-AB-V-4_R2_001	17765100.0	10093486.0
+fastqs | qc | 3dpf-AB-V-5_R1_001	13819100.0	11721550.0
+fastqs | qc | 3dpf-AB-V-5_R2_001	15732399.0	9808251.0
+fastqs | qc | 3dpf-AB-V-6_R1_001	15247393.0	12157802.0
+fastqs | qc | 3dpf-AB-V-6_R2_001	17518905.0	9886290.0
+fastqs | qc | 3dpf-fmr1-C-1_R1_001	14446231.0	11245731.0
+fastqs | qc | 3dpf-fmr1-C-1_R2_001	16638433.0	9053529.0
+fastqs | qc | 3dpf-fmr1-C-2_R1_001	12917437.0	10816660.0
+fastqs | qc | 3dpf-fmr1-C-2_R2_001	14902625.0	8831472.0
+fastqs | qc | 3dpf-fmr1-C-3_R1_001	18143162.0	15742872.0
+fastqs | qc | 3dpf-fmr1-C-3_R2_001	21193075.0	12692959.0
+fastqs | qc | 3dpf-fmr1-C-4_R1_001	15624697.0	12131160.0
+fastqs | qc | 3dpf-fmr1-C-4_R2_001	17954246.0	9801611.0
+fastqs | qc | 3dpf-fmr1-C-5_R1_001	14784516.0	15072943.0
+fastqs | qc | 3dpf-fmr1-C-5_R2_001	17410298.0	12447161.0
+fastqs | qc | 3dpf-fmr1-C-6_R1_001	17766347.0	9918920.0
+fastqs | qc | 3dpf-fmr1-C-6_R2_001	19375761.0	8309506.0
+fastqs | qc | 3dpf-fmr1-V-1_R1_001	13379321.0	11481525.0
+fastqs | qc | 3dpf-fmr1-V-1_R2_001	15350464.0	9510382.0
+fastqs | qc | 3dpf-fmr1-V-2_R1_001	15392792.0	13687028.0
+fastqs | qc | 3dpf-fmr1-V-2_R2_001	17874800.0	11205020.0
+fastqs | qc | 3dpf-fmr1-V-3_R1_001	16018500.0	13065539.0
+fastqs | qc | 3dpf-fmr1-V-3_R2_001	18525034.0	10559005.0
+fastqs | qc | 3dpf-fmr1-V-4_R1_001	15550761.0	12258752.0
+fastqs | qc | 3dpf-fmr1-V-4_R2_001	17965059.0	9844454.0
+fastqs | qc | 3dpf-fmr1-V-5_R1_001	15362797.0	11748005.0
+fastqs | qc | 3dpf-fmr1-V-5_R2_001	17718806.0	9391996.0
+fastqs | qc | 3dpf-fmr1-V-6_R1_001	14953822.0	11594370.0
+fastqs | qc | 3dpf-fmr1-V-6_R2_001	17254604.0	9293588.0
+fastqs | qc | 5dpf-AB-C-1_R1_001	16172265.0	12452346.0
+fastqs | qc | 5dpf-AB-C-1_R2_001	18543107.0	10081504.0
+fastqs | qc | 5dpf-AB-C-2_R1_001	14424337.0	10492360.0
+fastqs | qc | 5dpf-AB-C-2_R2_001	16401451.0	8515246.0
+fastqs | qc | 5dpf-AB-C-3_R1_001	15902893.0	11771739.0
+fastqs | qc | 5dpf-AB-C-3_R2_001	18338806.0	9335826.0
+fastqs | qc | 5dpf-AB-C-4_R1_001	15959264.0	11457393.0
+fastqs | qc | 5dpf-AB-C-4_R2_001	18616187.0	8800470.0
+fastqs | qc | 5dpf-AB-C-5_R1_001	14678485.0	12362439.0
+fastqs | qc | 5dpf-AB-C-5_R2_001	16751917.0	10289007.0
+fastqs | qc | 5dpf-AB-C-6_R1_001	14437824.0	11150698.0
+fastqs | qc | 5dpf-AB-C-6_R2_001	16315208.0	9273314.0
+fastqs | qc | 5dpf-AB-V-1_R1_001	16214609.0	11840994.0
+fastqs | qc | 5dpf-AB-V-1_R2_001	18588154.0	9467449.0
+fastqs | qc | 5dpf-AB-V-2_R1_001	15897188.0	11478642.0
+fastqs | qc | 5dpf-AB-V-2_R2_001	18255251.0	9120579.0
+fastqs | qc | 5dpf-AB-V-3_R1_001	15215191.0	12746158.0
+fastqs | qc | 5dpf-AB-V-3_R2_001	17649441.0	10311908.0
+fastqs | qc | 5dpf-AB-V-4_R1_001	15580638.0	10912112.0
+fastqs | qc | 5dpf-AB-V-4_R2_001	17836599.0	8656151.0
+fastqs | qc | 5dpf-AB-V-5_R1_001	15469740.0	11741955.0
+fastqs | qc | 5dpf-AB-V-5_R2_001	17577282.0	9634413.0
+fastqs | qc | 5dpf-AB-V-6_R1_001	36660505.0	51156913.0
+fastqs | qc | 5dpf-AB-V-6_R2_001	44783069.0	43034349.0
+fastqs | qc | 5dpf-fmr1-C-1_R1_001	17189444.0	13659981.0
+fastqs | qc | 5dpf-fmr1-C-1_R2_001	19920209.0	10929216.0
+fastqs | qc | 5dpf-fmr1-C-2_R1_001	16786668.0	12680763.0
+fastqs | qc | 5dpf-fmr1-C-2_R2_001	19523155.0	9944276.0
+fastqs | qc | 5dpf-fmr1-C-3_R1_001	15939730.0	11275582.0
+fastqs | qc | 5dpf-fmr1-C-3_R2_001	18316482.0	8898830.0
+fastqs | qc | 5dpf-fmr1-C-4_R1_001	15579520.0	11079580.0
+fastqs | qc | 5dpf-fmr1-C-4_R2_001	17923048.0	8736052.0
+fastqs | qc | 5dpf-fmr1-C-5_R1_001	17340488.0	13151849.0
+fastqs | qc | 5dpf-fmr1-C-5_R2_001	19899862.0	10592475.0
+fastqs | qc | 5dpf-fmr1-C-6_R1_001	16894584.0	12558566.0
+fastqs | qc | 5dpf-fmr1-C-6_R2_001	19343427.0	10109723.0
+fastqs | qc | 5dpf-fmr1-V-1_R1_001	17817297.0	15451973.0
+fastqs | qc | 5dpf-fmr1-V-1_R2_001	20683600.0	12585670.0
+fastqs | qc | 5dpf-fmr1-V-2_R1_001	14917818.0	12261142.0
+fastqs | qc | 5dpf-fmr1-V-2_R2_001	17173390.0	10005570.0
+fastqs | qc | 5dpf-fmr1-V-3_R1_001	18418301.0	16416514.0
+fastqs | qc | 5dpf-fmr1-V-3_R2_001	21404412.0	13430403.0
+fastqs | qc | 5dpf-fmr1-V-4_R1_001	17179801.0	14262123.0
+fastqs | qc | 5dpf-fmr1-V-4_R2_001	19801629.0	11640295.0
+fastqs | qc | 5dpf-fmr1-V-5_R1_001	15238144.0	12756196.0
+fastqs | qc | 5dpf-fmr1-V-5_R2_001	17553525.0	10440815.0
+fastqs | qc | 5dpf-fmr1-V-6_R1_001	16276296.0	12243169.0
+fastqs | qc | 5dpf-fmr1-V-6_R2_001	18820641.0	9698824.0
+fastqs | trimmed | qc | 1dpf-AB-C-1_R1	13871799.0	14499671.0
+fastqs | trimmed | qc | 1dpf-AB-C-1_R2	16010274.0	12361196.0
+fastqs | trimmed | qc | 1dpf-AB-C-2_R1	6652688.0	19344104.0
+fastqs | trimmed | qc | 1dpf-AB-C-2_R2	7496825.0	18499967.0
+fastqs | trimmed | qc | 1dpf-AB-C-3_R1	14317232.0	14280335.0
+fastqs | trimmed | qc | 1dpf-AB-C-3_R2	16651672.0	11945895.0
+fastqs | trimmed | qc | 1dpf-AB-C-4_R1	15052168.0	15277884.0
+fastqs | trimmed | qc | 1dpf-AB-C-4_R2	17408006.0	12922046.0
+fastqs | trimmed | qc | 1dpf-AB-C-5_R1	12245647.0	12633733.0
+fastqs | trimmed | qc | 1dpf-AB-C-5_R2	14068674.0	10810706.0
+fastqs | trimmed | qc | 1dpf-AB-C-6_R1	15674332.0	12554534.0
+fastqs | trimmed | qc | 1dpf-AB-C-6_R2	17966254.0	10262612.0
+fastqs | trimmed | qc | 1dpf-AB-V-1_R1	12538428.0	13433178.0
+fastqs | trimmed | qc | 1dpf-AB-V-1_R2	14459081.0	11512525.0
+fastqs | trimmed | qc | 1dpf-AB-V-2_R1	13113303.0	12777325.0
+fastqs | trimmed | qc | 1dpf-AB-V-2_R2	15092522.0	10798106.0
+fastqs | trimmed | qc | 1dpf-AB-V-3_R1	8500368.0	12716698.0
+fastqs | trimmed | qc | 1dpf-AB-V-3_R2	9666267.0	11550799.0
+fastqs | trimmed | qc | 1dpf-AB-V-4_R1	13640747.0	13595726.0
+fastqs | trimmed | qc | 1dpf-AB-V-4_R2	15717594.0	11518879.0
+fastqs | trimmed | qc | 1dpf-AB-V-5_R1	11457275.0	13677213.0
+fastqs | trimmed | qc | 1dpf-AB-V-5_R2	13123763.0	12010725.0
+fastqs | trimmed | qc | 1dpf-AB-V-6_R1	12881464.0	12484578.0
+fastqs | trimmed | qc | 1dpf-AB-V-6_R2	14858926.0	10507116.0
+fastqs | trimmed | qc | 1dpf-fmr1-C-1B_R1	12821800.0	13931538.0
+fastqs | trimmed | qc | 1dpf-fmr1-C-1B_R2	14819883.0	11933455.0
+fastqs | trimmed | qc | 1dpf-fmr1-C-2_R1	14048755.0	16215313.0
+fastqs | trimmed | qc | 1dpf-fmr1-C-2_R2	16365459.0	13898609.0
+fastqs | trimmed | qc | 1dpf-fmr1-C-3_R1	12120553.0	12538379.0
+fastqs | trimmed | qc | 1dpf-fmr1-C-3_R2	13985969.0	10672963.0
+fastqs | trimmed | qc | 1dpf-fmr1-C-4_R1	14313861.0	14190973.0
+fastqs | trimmed | qc | 1dpf-fmr1-C-4_R2	16669583.0	11835251.0
+fastqs | trimmed | qc | 1dpf-fmr1-C-5_R1	13417491.0	13721460.0
+fastqs | trimmed | qc | 1dpf-fmr1-C-5_R2	15519198.0	11619753.0
+fastqs | trimmed | qc | 1dpf-fmr1-C-6_R1	9846362.0	10094245.0
+fastqs | trimmed | qc | 1dpf-fmr1-C-6_R2	11251994.0	8688613.0
+fastqs | trimmed | qc | 1dpf-fmr1-V-1_R1	13830936.0	13178736.0
+fastqs | trimmed | qc | 1dpf-fmr1-V-1_R2	16122653.0	10887019.0
+fastqs | trimmed | qc | 1dpf-fmr1-V-2_R1	14479467.0	13896201.0
+fastqs | trimmed | qc | 1dpf-fmr1-V-2_R2	16767924.0	11607744.0
+fastqs | trimmed | qc | 1dpf-fmr1-V-3_S1_L001_R1	12738322.0	12574744.0
+fastqs | trimmed | qc | 1dpf-fmr1-V-3_S1_L001_R2	14740934.0	10572132.0
+fastqs | trimmed | qc | 1dpf-fmr1-V-4_R1	13435239.0	14216472.0
+fastqs | trimmed | qc | 1dpf-fmr1-V-4_R2	15498972.0	12152739.0
+fastqs | trimmed | qc | 1dpf-fmr1-V-5_R1	12995209.0	14065442.0
+fastqs | trimmed | qc | 1dpf-fmr1-V-5_R2	14969723.0	12090928.0
+fastqs | trimmed | qc | 1dpf-fmr1-V-6_R1	11561111.0	12616164.0
+fastqs | trimmed | qc | 1dpf-fmr1-V-6_R2	13284340.0	10892935.0
+fastqs | trimmed | qc | 2dpf-AB-C-1_R1	14515057.0	13224635.0
+fastqs | trimmed | qc | 2dpf-AB-C-1_R2	16668880.0	11070812.0
+fastqs | trimmed | qc | 2dpf-AB-C-2_R1	13573225.0	13859070.0
+fastqs | trimmed | qc | 2dpf-AB-C-2_R2	15502608.0	11929687.0
+fastqs | trimmed | qc | 2dpf-AB-C-3_R1	14740708.0	13383620.0
+fastqs | trimmed | qc | 2dpf-AB-C-3_R2	16903604.0	11220724.0
+fastqs | trimmed | qc | 2dpf-AB-C-4_R1	14064027.0	11475563.0
+fastqs | trimmed | qc | 2dpf-AB-C-4_R2	16097405.0	9442185.0
+fastqs | trimmed | qc | 2dpf-AB-C-5_R1	12155133.0	12578925.0
+fastqs | trimmed | qc | 2dpf-AB-C-5_R2	13944908.0	10789150.0
+fastqs | trimmed | qc | 2dpf-AB-C-6_R1	13194145.0	12615134.0
+fastqs | trimmed | qc | 2dpf-AB-C-6_R2	15208316.0	10600963.0
+fastqs | trimmed | qc | 2dpf-AB-V-1_R1	15685781.0	13751912.0
+fastqs | trimmed | qc | 2dpf-AB-V-1_R2	18041736.0	11395957.0
+fastqs | trimmed | qc | 2dpf-AB-V-2_R1	15077204.0	12996474.0
+fastqs | trimmed | qc | 2dpf-AB-V-2_R2	17402019.0	10671659.0
+fastqs | trimmed | qc | 2dpf-AB-V-3_R1	14592715.0	11617519.0
+fastqs | trimmed | qc | 2dpf-AB-V-3_R2	16666193.0	9544041.0
+fastqs | trimmed | qc | 2dpf-AB-V-4_R1	15142040.0	13041194.0
+fastqs | trimmed | qc | 2dpf-AB-V-4_R2	17376438.0	10806796.0
+fastqs | trimmed | qc | 2dpf-AB-V-5_R1	12274716.0	10873588.0
+fastqs | trimmed | qc | 2dpf-AB-V-5_R2	13915848.0	9232456.0
+fastqs | trimmed | qc | 2dpf-AB-V-6_R1	14655480.0	13433919.0
+fastqs | trimmed | qc | 2dpf-AB-V-6_R2	16778758.0	11310641.0
+fastqs | trimmed | qc | 2dpf-fmr1-C-1_R1	16168145.0	15351420.0
+fastqs | trimmed | qc | 2dpf-fmr1-C-1_R2	18854443.0	12665122.0
+fastqs | trimmed | qc | 2dpf-fmr1-C-2_R1	15708379.0	14556266.0
+fastqs | trimmed | qc | 2dpf-fmr1-C-2_R2	18191896.0	12072749.0
+fastqs | trimmed | qc | 2dpf-fmr1-C-3_R1	14103385.0	13034707.0
+fastqs | trimmed | qc | 2dpf-fmr1-C-3_R2	16336738.0	10801354.0
+fastqs | trimmed | qc | 2dpf-fmr1-C-4_R1	15989962.0	13400351.0
+fastqs | trimmed | qc | 2dpf-fmr1-C-4_R2	18497616.0	10892697.0
+fastqs | trimmed | qc | 2dpf-fmr1-C-5_R1	14312436.0	12883908.0
+fastqs | trimmed | qc | 2dpf-fmr1-C-5_R2	16625434.0	10570910.0
+fastqs | trimmed | qc | 2dpf-fmr1-C-6_R1	14398717.0	13253382.0
+fastqs | trimmed | qc | 2dpf-fmr1-C-6_R2	16573213.0	11078886.0
+fastqs | trimmed | qc | 2dpf-fmr1-V-1_R1	16359270.0	16428348.0
+fastqs | trimmed | qc | 2dpf-fmr1-V-1_R2	19021488.0	13766130.0
+fastqs | trimmed | qc | 2dpf-fmr1-V-2_R1	14857832.0	13019210.0
+fastqs | trimmed | qc | 2dpf-fmr1-V-2_R2	17234991.0	10642051.0
+fastqs | trimmed | qc | 2dpf-fmr1-V-3_R1	14679518.0	13169178.0
+fastqs | trimmed | qc | 2dpf-fmr1-V-3_R2	17029317.0	10819379.0
+fastqs | trimmed | qc | 2dpf-fmr1-V-4_R1	15248622.0	12910307.0
+fastqs | trimmed | qc | 2dpf-fmr1-V-4_R2	17633210.0	10525719.0
+fastqs | trimmed | qc | 2dpf-fmr1-V-5_R1	14032801.0	12110094.0
+fastqs | trimmed | qc | 2dpf-fmr1-V-5_R2	16086454.0	10056441.0
+fastqs | trimmed | qc | 2dpf-fmr1-V-6_R1	15212927.0	13848357.0
+fastqs | trimmed | qc | 2dpf-fmr1-V-6_R2	17552913.0	11508371.0
+fastqs | trimmed | qc | 3dpf-AB-C-1_R1	16283891.0	12927760.0
+fastqs | trimmed | qc | 3dpf-AB-C-1_R2	18741663.0	10469988.0
+fastqs | trimmed | qc | 3dpf-AB-C-2_R1	15148805.0	12448540.0
+fastqs | trimmed | qc | 3dpf-AB-C-2_R2	17401592.0	10195753.0
+fastqs | trimmed | qc | 3dpf-AB-C-3_R1	16609736.0	13058296.0
+fastqs | trimmed | qc | 3dpf-AB-C-3_R2	19097308.0	10570724.0
+fastqs | trimmed | qc | 3dpf-AB-C-4_R1	12381714.0	12501133.0
+fastqs | trimmed | qc | 3dpf-AB-C-4_R2	14078057.0	10804790.0
+fastqs | trimmed | qc | 3dpf-AB-C-5_R1	14198464.0	11463211.0
+fastqs | trimmed | qc | 3dpf-AB-C-5_R2	16328419.0	9333256.0
+fastqs | trimmed | qc | 3dpf-AB-C-6_R1	17315122.0	8192238.0
+fastqs | trimmed | qc | 3dpf-AB-C-6_R2	18613915.0	6893445.0
+fastqs | trimmed | qc | 3dpf-AB-V-1_R1	15522391.0	12311584.0
+fastqs | trimmed | qc | 3dpf-AB-V-1_R2	17917851.0	9916124.0
+fastqs | trimmed | qc | 3dpf-AB-V-2_R1	16312320.0	12733841.0
+fastqs | trimmed | qc | 3dpf-AB-V-2_R2	18725682.0	10320479.0
+fastqs | trimmed | qc | 3dpf-AB-V-3_R1	16438913.0	12257039.0
+fastqs | trimmed | qc | 3dpf-AB-V-3_R2	18962820.0	9733132.0
+fastqs | trimmed | qc | 3dpf-AB-V-4_R1	15440374.0	12350760.0
+fastqs | trimmed | qc | 3dpf-AB-V-4_R2	17746673.0	10044461.0
+fastqs | trimmed | qc | 3dpf-AB-V-5_R1	13816883.0	11616455.0
+fastqs | trimmed | qc | 3dpf-AB-V-5_R2	15703179.0	9730159.0
+fastqs | trimmed | qc | 3dpf-AB-V-6_R1	15241816.0	12104946.0
+fastqs | trimmed | qc | 3dpf-AB-V-6_R2	17503464.0	9843298.0
+fastqs | trimmed | qc | 3dpf-fmr1-C-1_R1	14439365.0	11216438.0
+fastqs | trimmed | qc | 3dpf-fmr1-C-1_R2	16628471.0	9027332.0
+fastqs | trimmed | qc | 3dpf-fmr1-C-2_R1	12902245.0	10721566.0
+fastqs | trimmed | qc | 3dpf-fmr1-C-2_R2	14899178.0	8724633.0
+fastqs | trimmed | qc | 3dpf-fmr1-C-3_R1	18138065.0	15694778.0
+fastqs | trimmed | qc | 3dpf-fmr1-C-3_R2	21181048.0	12651795.0
+fastqs | trimmed | qc | 3dpf-fmr1-C-4_R1	15611198.0	12093401.0
+fastqs | trimmed | qc | 3dpf-fmr1-C-4_R2	17934510.0	9770089.0
+fastqs | trimmed | qc | 3dpf-fmr1-C-5_R1	14768556.0	15017457.0
+fastqs | trimmed | qc | 3dpf-fmr1-C-5_R2	17398404.0	12387609.0
+fastqs | trimmed | qc | 3dpf-fmr1-C-6_R1	17732106.0	9834488.0
+fastqs | trimmed | qc | 3dpf-fmr1-C-6_R2	19322263.0	8244331.0
+fastqs | trimmed | qc | 3dpf-fmr1-V-1_R1	13375351.0	11426955.0
+fastqs | trimmed | qc | 3dpf-fmr1-V-1_R2	15334193.0	9468113.0
+fastqs | trimmed | qc | 3dpf-fmr1-V-2_R1	15380729.0	13613560.0
+fastqs | trimmed | qc | 3dpf-fmr1-V-2_R2	17844263.0	11150026.0
+fastqs | trimmed | qc | 3dpf-fmr1-V-3_R1	16006977.0	13001369.0
+fastqs | trimmed | qc | 3dpf-fmr1-V-3_R2	18508712.0	10499634.0
+fastqs | trimmed | qc | 3dpf-fmr1-V-4_R1	15543250.0	12205612.0
+fastqs | trimmed | qc | 3dpf-fmr1-V-4_R2	17945866.0	9802996.0
+fastqs | trimmed | qc | 3dpf-fmr1-V-5_R1	15352103.0	11690232.0
+fastqs | trimmed | qc | 3dpf-fmr1-V-5_R2	17695088.0	9347247.0
+fastqs | trimmed | qc | 3dpf-fmr1-V-6_R1	14944926.0	11534344.0
+fastqs | trimmed | qc | 3dpf-fmr1-V-6_R2	17236888.0	9242382.0
+fastqs | trimmed | qc | 5dpf-AB-C-1_R1	16162608.0	12376100.0
+fastqs | trimmed | qc | 5dpf-AB-C-1_R2	18512525.0	10026183.0
+fastqs | trimmed | qc | 5dpf-AB-C-2_R1	14410264.0	10419178.0
+fastqs | trimmed | qc | 5dpf-AB-C-2_R2	16373363.0	8456079.0
+fastqs | trimmed | qc | 5dpf-AB-C-3_R1	15901704.0	11706172.0
+fastqs | trimmed | qc | 5dpf-AB-C-3_R2	18324562.0	9283314.0
+fastqs | trimmed | qc | 5dpf-AB-C-4_R1	15948252.0	11406804.0
+fastqs | trimmed | qc | 5dpf-AB-C-4_R2	18601013.0	8754043.0
+fastqs | trimmed | qc | 5dpf-AB-C-5_R1	14680833.0	12235775.0
+fastqs | trimmed | qc | 5dpf-AB-C-5_R2	16720106.0	10196502.0
+fastqs | trimmed | qc | 5dpf-AB-C-6_R1	14427277.0	11076388.0
+fastqs | trimmed | qc | 5dpf-AB-C-6_R2	16282691.0	9220974.0
+fastqs | trimmed | qc | 5dpf-AB-V-1_R1	16200275.0	11788061.0
+fastqs | trimmed | qc | 5dpf-AB-V-1_R2	18566860.0	9421476.0
+fastqs | trimmed | qc | 5dpf-AB-V-2_R1	15887241.0	11434426.0
+fastqs | trimmed | qc | 5dpf-AB-V-2_R2	18241769.0	9079898.0
+fastqs | trimmed | qc | 5dpf-AB-V-3_R1	15199998.0	12683118.0
+fastqs | trimmed | qc | 5dpf-AB-V-3_R2	17640822.0	10242294.0
+fastqs | trimmed | qc | 5dpf-AB-V-4_R1	15574170.0	10871052.0
+fastqs | trimmed | qc | 5dpf-AB-V-4_R2	17821996.0	8623226.0
+fastqs | trimmed | qc | 5dpf-AB-V-5_R1	15467881.0	11677026.0
+fastqs | trimmed | qc | 5dpf-AB-V-5_R2	17559315.0	9585592.0
+fastqs | trimmed | qc | 5dpf-AB-V-6_R1	36627247.0	51012991.0
+fastqs | trimmed | qc | 5dpf-AB-V-6_R2	44770424.0	42869814.0
+fastqs | trimmed | qc | 5dpf-fmr1-C-1_R1	17182779.0	13609734.0
+fastqs | trimmed | qc | 5dpf-fmr1-C-1_R2	19900348.0	10892165.0
+fastqs | trimmed | qc | 5dpf-fmr1-C-2_R1	16778346.0	12630421.0
+fastqs | trimmed | qc | 5dpf-fmr1-C-2_R2	19500866.0	9907901.0
+fastqs | trimmed | qc | 5dpf-fmr1-C-3_R1	15929013.0	11238802.0
+fastqs | trimmed | qc | 5dpf-fmr1-C-3_R2	18303900.0	8863915.0
+fastqs | trimmed | qc | 5dpf-fmr1-C-4_R1	15569959.0	11038174.0
+fastqs | trimmed | qc | 5dpf-fmr1-C-4_R2	17908359.0	8699774.0
+fastqs | trimmed | qc | 5dpf-fmr1-C-5_R1	17331573.0	13096082.0
+fastqs | trimmed | qc | 5dpf-fmr1-C-5_R2	19877525.0	10550130.0
+fastqs | trimmed | qc | 5dpf-fmr1-C-6_R1	16877369.0	12500948.0
+fastqs | trimmed | qc | 5dpf-fmr1-C-6_R2	19320310.0	10058007.0
+fastqs | trimmed | qc | 5dpf-fmr1-V-1_R1	17806794.0	15393561.0
+fastqs | trimmed | qc | 5dpf-fmr1-V-1_R2	20664023.0	12536332.0
+fastqs | trimmed | qc | 5dpf-fmr1-V-2_R1	14916072.0	12190739.0
+fastqs | trimmed | qc | 5dpf-fmr1-V-2_R2	17153297.0	9953514.0
+fastqs | trimmed | qc | 5dpf-fmr1-V-3_R1	18405841.0	16346080.0
+fastqs | trimmed | qc | 5dpf-fmr1-V-3_R2	21377738.0	13374183.0
+fastqs | trimmed | qc | 5dpf-fmr1-V-4_R1	17168104.0	14196521.0
+fastqs | trimmed | qc | 5dpf-fmr1-V-4_R2	19774835.0	11589790.0
+fastqs | trimmed | qc | 5dpf-fmr1-V-5_R1	15222773.0	12683953.0
+fastqs | trimmed | qc | 5dpf-fmr1-V-5_R2	17525151.0	10381575.0
+fastqs | trimmed | qc | 5dpf-fmr1-V-6_R1	16264267.0	12189429.0
+fastqs | trimmed | qc | 5dpf-fmr1-V-6_R2	18796414.0	9657282.0
