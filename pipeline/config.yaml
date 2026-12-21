@@ -1,0 +1,105 @@
+samples:
+  # 1 dpf - Wild type
+  - 1dpf-AB-C-1
+  - 1dpf-AB-C-2
+  - 1dpf-AB-C-3
+  - 1dpf-AB-C-4
+  - 1dpf-AB-C-5
+  - 1dpf-AB-C-6
+  - 1dpf-AB-V-1
+  - 1dpf-AB-V-2
+  - 1dpf-AB-V-3
+  - 1dpf-AB-V-4
+  - 1dpf-AB-V-5
+  - 1dpf-AB-V-6
+  # 1 dpf - Knockout
+  - 1dpf-fmr1-C-1B
+  - 1dpf-fmr1-C-2
+  - 1dpf-fmr1-C-3
+  - 1dpf-fmr1-C-4
+  - 1dpf-fmr1-C-5
+  - 1dpf-fmr1-C-6
+  - 1dpf-fmr1-V-1
+  - 1dpf-fmr1-V-2
+  - 1dpf-fmr1-V-3_S1_L001
+  - 1dpf-fmr1-V-4
+  - 1dpf-fmr1-V-5
+  - 1dpf-fmr1-V-6
+  # 2 dpf - Wild type
+  - 2dpf-AB-C-1
+  - 2dpf-AB-C-2
+  - 2dpf-AB-C-3
+  - 2dpf-AB-C-4
+  - 2dpf-AB-C-5
+  - 2dpf-AB-C-6
+  - 2dpf-AB-V-1
+  - 2dpf-AB-V-2
+  - 2dpf-AB-V-3
+  - 2dpf-AB-V-4
+  - 2dpf-AB-V-5
+  - 2dpf-AB-V-6
+  # 2 dpf - Knockout
+  - 2dpf-fmr1-C-1
+  - 2dpf-fmr1-C-2
+  - 2dpf-fmr1-C-3
+  - 2dpf-fmr1-C-4
+  - 2dpf-fmr1-C-5
+  - 2dpf-fmr1-C-6
+  - 2dpf-fmr1-V-1
+  - 2dpf-fmr1-V-2
+  - 2dpf-fmr1-V-3
+  - 2dpf-fmr1-V-4
+  - 2dpf-fmr1-V-5
+  - 2dpf-fmr1-V-6
+  # 3 dpf - Wild type
+  - 3dpf-AB-C-1
+  - 3dpf-AB-C-2
+  - 3dpf-AB-C-3
+  - 3dpf-AB-C-4
+  - 3dpf-AB-C-5
+  - 3dpf-AB-C-6
+  - 3dpf-AB-V-1
+  - 3dpf-AB-V-2
+  - 3dpf-AB-V-3
+  - 3dpf-AB-V-4
+  - 3dpf-AB-V-5
+  - 3dpf-AB-V-6
+  # 3 dpf - Knockout
+  - 3dpf-fmr1-C-1
+  - 3dpf-fmr1-C-2
+  - 3dpf-fmr1-C-3
+  - 3dpf-fmr1-C-4
+  - 3dpf-fmr1-C-5
+  - 3dpf-fmr1-C-6
+  - 3dpf-fmr1-V-1
+  - 3dpf-fmr1-V-2
+  - 3dpf-fmr1-V-3
+  - 3dpf-fmr1-V-4
+  - 3dpf-fmr1-V-5
+  - 3dpf-fmr1-V-6
+  # 5 dpf - Wild type
+  - 5dpf-AB-C-1
+  - 5dpf-AB-C-2
+  - 5dpf-AB-C-3
+  - 5dpf-AB-C-4
+  - 5dpf-AB-C-5
+  - 5dpf-AB-C-6
+  - 5dpf-AB-V-1
+  - 5dpf-AB-V-2
+  - 5dpf-AB-V-3
+  - 5dpf-AB-V-4
+  - 5dpf-AB-V-5
+  - 5dpf-AB-V-6
+  # 5 dpf - Knockout
+  - 5dpf-fmr1-C-1
+  - 5dpf-fmr1-C-2
+  - 5dpf-fmr1-C-3
+  - 5dpf-fmr1-C-4
+  - 5dpf-fmr1-C-5
+  - 5dpf-fmr1-C-6
+  - 5dpf-fmr1-V-1
+  - 5dpf-fmr1-V-2
+  - 5dpf-fmr1-V-3
+  - 5dpf-fmr1-V-4
+  - 5dpf-fmr1-V-5
+  - 5dpf-fmr1-V-6

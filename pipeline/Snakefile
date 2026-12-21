@@ -1,0 +1,328 @@
+configfile: "pipeline/config.yaml"
+
+SAMPLES = config["samples"]
+
+# The inputs for this rule establishes the final workflow targets 
+
+rule all:
+    input:
+        "multiqc_report.html",
+        "star_counts.tsv",
+        "star_counts.tsv.summary",
+        "PCA.png",
+        "PCA_VST.png",
+        "volcano.png",
+        "DEGs_5dpf_fmr1_cortisol_vs_vehicle.csv",
+        "heatmap.png"
+
+
+# This rule performs quality control on raw reads before trimming 
+rule fastq_qc:
+    input:
+        "fastqs/00_fastq/{sample}_R{read}_001.fastq.gz"
+        # raw fastq file for each sample and direction of read 
+    output:
+        html="fastqs/qc/{sample}_R{read}_001_fastqc.html",
+        zip="fastqs/qc/{sample}_R{read}_001_fastqc.zip"
+        # HTML report and FastQC results for later steps in MultiQC analysis 
+    shell:
+        """
+        mkdir -p fastqs/qc
+        fastqc -o fastqs/qc {input:q}
+        """
+
+#This rule performs cutdapt and removes adapter sequences and filters short reads
+rule trim_filter:
+    input:
+        "fastqs/00_fastq/{sample}_R1_001.fastq.gz",
+        "fastqs/00_fastq/{sample}_R2_001.fastq.gz"
+    output:
+        # output is trimmed forward and reverse reads for alignment
+        "fastqs/trimmed/{sample}_R1_trimmed.fastq.gz",
+        "fastqs/trimmed/{sample}_R2_trimmed.fastq.gz"
+    threads: 32 
+    shell:
+        """
+        mkdir -p fastqs/trimmed 
+        cutadapt -j {threads} -m 20 \
+            -a AGATCGGAAGAGCACACGTCTGAACTCCAGTCA \
+            -A AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT \
+            -o {output[0]:q} \
+            -p {output[1]:q} \
+            {input[0]:q} {input[1]:q}
+        """
+
+# This rule evaluates sequencing quality after adapter trimming
+rule trim_qc:
+    input:
+        "fastqs/trimmed/{sample}_R{read}_trimmed.fastq.gz"
+    output:
+        html="fastqs/trimmed/qc/{sample}_R{read}_trimmed_fastqc.html",
+        zip="fastqs/trimmed/qc/{sample}_R{read}_trimmed_fastqc.zip"
+    shell:
+        """
+        mkdir -p fastqs/trimmed/qc
+        fastqc -o fastqs/trimmed/qc {input:q}
+        """
+
+#This rule downloads the zebrafish reference genome and annotations 
+rule fetch_genome:
+    output:
+        fasta="genome/genome.fna",
+        gtf="genome/annotations.gtf"
+    shell:
+        """
+        mkdir -p genome
+
+        wget -O genome/genome.fna.gz https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/040/795/GCF_052040795.1_GRCz12ab/GCF_052040795.1_GRCz12ab_genomic.fna.gz
+        gzip -d -f genome/genome.fna.gz
+
+        wget -O genome/annotations.gtf.gz https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/040/795/GCF_052040795.1_GRCz12ab/GCF_052040795.1_GRCz12ab_genomic.gtf.gz
+        gzip -d -f genome/annotations.gtf.gz
+        """
+        # shell commands are creating reference genome directory and downloading and decompressing the annotations and the reference genome 
+
+#This rule generates the STAR genome index using the zebrafish reference genome 
+rule star_sa:
+    input:
+        fasta="genome/genome.fna",
+        gtf="genome/annotations.gtf"
+    output:
+        genome="genome/star/Genome",
+        sa="genome/star/SA",
+        saindex="genome/star/SAindex"
+    threads: 32 
+    shell:
+        """
+        mkdir -p genome/star
+
+        STAR --runThreadN {threads} \
+            --runMode genomeGenerate \
+            --genomeDir genome/star \
+            --genomeFastaFiles {input.fasta:q} \
+            --sjdbGTFfile {input.gtf:q} \
+            --sjdbOverhang 149 \
+            --genomeSAindexNbases 14
+        """
+        # shell commands, generate the genome index and incorporates annotated splice junctions
+
+# This rule performs the first-pass STAR alignment using trimmed reads 
+rule star_align_first:
+    input:
+        genome="genome/star/Genome",
+        sa="genome/star/SA",
+        saindex="genome/star/SAindex",
+        manifest="manifest_trimmed.tsv",
+        r1=expand("fastqs/trimmed/{sample}_R1_trimmed.fastq.gz", sample=SAMPLES),
+        r2=expand("fastqs/trimmed/{sample}_R2_trimmed.fastq.gz", sample=SAMPLES)
+    output:
+        bam="alignment/star/first_pass/Aligned.out.bam",
+        sj="alignment/star/first_pass/SJ.out.tab",
+        log="alignment/star/first_pass/Log.final.out"
+    threads: 32 
+    shell:
+        """
+        mkdir -p alignment/star/first_pass 
+
+        STAR --runThreadN {threads} \
+            --runMode alignReads \
+            --genomeDir genome/star \
+            --readFilesManifest {input.manifest:q} \
+            --readFilesCommand zcat \
+            --outSAMtype BAM Unsorted \
+            --outSAMunmapped Within \
+            --outFileNamePrefix alignment/star/first_pass/
+        """
+        # creates the first-pass alignment directory and align trimmed reads and identify splice junctions
+
+# This rule performs second-pass STAR alignment using the splice junctions from the first-pass 
+rule star_align_second:
+    input:
+        genome="genome/star/Genome",
+        sa="genome/star/SA",
+        saindex="genome/star/SAindex",
+        manifest="manifest_trimmed.tsv",
+        sj="alignment/star/first_pass/SJ.out.tab",
+        r1=expand("fastqs/trimmed/{sample}_R1_trimmed.fastq.gz", sample=SAMPLES),
+        r2=expand("fastqs/trimmed/{sample}_R2_trimmed.fastq.gz", sample=SAMPLES)
+    output:
+        bam="alignment/star/second_pass/Aligned.out.bam",
+        sj="alignment/star/second_pass/SJ.out.tab",
+        log="alignment/star/second_pass/Log.final.out"
+    threads: 64 
+    shell:
+        """
+            mkdir -p alignment/star/second_pass
+
+            STAR --runThreadN {threads} \
+                --runMode alignReads \
+                --genomeDir genome/star \
+                --readFilesManifest {input.manifest:q} \
+                --readFilesCommand zcat \
+                --outSAMtype BAM Unsorted \
+                --outSAMunmapped Within \
+                --outSAMattributes NH HI AS nM RG \
+                --limitSjdbInsertNsj 3000000 \
+                --sjdbFileChrStartEnd {input.sj:q} \
+                --outFileNamePrefix alignment/star/second_pass/
+        """
+        # Creates second-pass alignment directory and align reads using slice junctions from the first pass 
+
+# This rule is sorting the second-pass STAR alignment
+rule samtools_sort:
+    input:
+        "alignment/star/second_pass/Aligned.out.bam"
+    output:
+        "alignment/star/second_pass/Aligned.sorted.bam"
+    threads: 32
+    shell:
+        """
+        samtools sort -@ {threads} \
+            -o {output:q} \
+            {input:q}
+        """
+        # sort alignment records by genomic position
+
+rule samtools_index:
+    input:
+        "alignment/star/second_pass/Aligned.sorted.bam"
+    output:
+        "alignment/star/second_pass/Aligned.sorted.bam.bai"
+    threads: 32
+    shell:
+        """
+        samtools index -@ {threads} {input:q}
+        """
+
+# Evaluate alignment stats 
+rule flagstat:
+    input:
+        bam="alignment/star/second_pass/Aligned.sorted.bam",
+        bai="alignment/star/second_pass/Aligned.sorted.bam.bai"
+    output:
+        "star_flagstat.txt"
+    threads: 32 
+    shell:
+        """
+        samtools flagstat -@ {threads} {input.bam:q} > {output:q}
+        """
+        # calcualte the mapping, pairing, and alignment stats 
+
+# Evaluate BAM alignment quality and RNA-seq specific quality metrics
+# Evaluate RNA-seq specific quality metrics using Qualimap
+rule qualimap:
+    input:
+        bam="alignment/star/second_pass/Aligned.sorted.bam",
+        bai="alignment/star/second_pass/Aligned.sorted.bam.bai",
+        gtf="genome/annotations.gtf"
+    output:
+        rna_html="qualimap/star/rnaseq/qualimapReport.html",
+        rna_results="qualimap/star/rnaseq/rnaseq_qc_results.txt"
+    threads: 32
+    shell:
+        """
+        mkdir -p qualimap/star/rnaseq
+
+        samtools sort -n -@ {threads} -m 3G \
+            -T "$TMPDIR/qualimap_sort" \
+            -o "$TMPDIR/Aligned.namesorted.bam" \
+            {input.bam:q}
+
+        qualimap rnaseq \
+            --java-mem-size=192G \
+            -outdir qualimap/star/rnaseq \
+            -bam "$TMPDIR/Aligned.namesorted.bam" \
+            -gtf {input.gtf:q} \
+            -pe \
+            -s
+        """
+        # Used temporary storage to accommodate the large BAM file
+
+# Identify and mark duplicate sequencing fragments using Picard 
+rule mark_duplicates:
+    input:
+        "alignment/star/second_pass/Aligned.sorted.bam"
+    output:
+        bam="dedup/star.bam",
+        metrics="logs/star_duplicates"
+    shell:
+        """
+        mkdir -p logs 
+        mkdir -p dedup
+
+        picard MarkDuplicates \
+            -I {input:q} \
+            -M {output.metrics:q} \
+            -O {output.bam:q} \
+            --TMP_DIR "$TMPDIR" \
+            --VALIDATION_STRINGENCY SILENT
+        """
+
+# This rule quantifies gene expression across sequencing libraries
+rule count:
+    input:
+        bam="dedup/star.bam",
+        gtf="genome/annotations.gtf"
+    output:
+        counts="star_counts.tsv",
+        summary="star_counts.tsv.summary"
+    threads: 32
+    shell:
+        """
+        featureCounts \
+            {input.bam:q} \
+            -T {threads} \
+            -p \
+            --countReadPairs \
+            --byReadGroup \
+            --ignoreDup \
+            -s 2 \
+            -t exon \
+            -g gene_id \
+            -a {input.gtf:q} \
+            -o {output.counts:q} \
+            --verbose
+        """
+# This rule Performs clustering, PCA, and differential gene expression analysis 
+rule differential_expression:
+    input:
+        counts="star_counts.tsv",
+        analysis="pipeline/differential_expression.py"
+    output:
+        heatmap="heatmap.png",
+        pca="PCA.png",
+        pca_vsts="PCA_VST.png",
+        volcano="volcano.png",
+        degs="DEGs_5dpf_fmr1_cortisol_vs_vehicle.csv"
+    threads: 32 
+    shell:
+        """
+        python {input.analysis:q} {input.counts:q} {threads}
+        """
+
+# This rule combines QC reports from the entire workflow and generate a final MultiQC report 
+rule report:
+    input:
+        raw=expand("fastqs/qc/{sample}_R{read}_001_fastqc.zip",
+                   sample=SAMPLES, read=[1, 2]),
+        trimmed=expand("fastqs/trimmed/qc/{sample}_R{read}_trimmed_fastqc.zip",
+                       sample=SAMPLES, read=[1, 2]),
+        first_pass="alignment/star/first_pass/Log.final.out",
+        second_pass="alignment/star/second_pass/Log.final.out",
+        flagstat="star_flagstat.txt",
+        duplicates="logs/star_duplicates",
+        counts="star_counts.tsv.summary",
+        rnaseq="qualimap/star/rnaseq/rnaseq_qc_results.txt"
+    output:
+        "multiqc_report.html"
+    shell:
+        """
+        multiqc --force -d fastqs/qc/ fastqs/trimmed/qc/ \
+            alignment/star/ logs/ qualimap/star/rnaseq/ \
+            star_flagstat.txt star_counts.tsv.summary
+        """
+
+
+
+
+
