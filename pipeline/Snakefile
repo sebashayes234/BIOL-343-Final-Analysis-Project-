@@ -3,10 +3,9 @@ configfile: "pipeline/config.yaml"
 SAMPLES = config["samples"]
 
 # The inputs for this rule establishes the final workflow targets 
-
 rule all:
     input:
-        "multiqc_report.html",
+        "multiqc_final/multiqc_report.html",
         "star_counts.tsv",
         "star_counts.tsv.summary",
         "PCA.png",
@@ -209,19 +208,26 @@ rule flagstat:
         # calcualte the mapping, pairing, and alignment stats 
 
 # Evaluate BAM alignment quality and RNA-seq specific quality metrics
-# Evaluate RNA-seq specific quality metrics using Qualimap
 rule qualimap:
     input:
         bam="alignment/star/second_pass/Aligned.sorted.bam",
         bai="alignment/star/second_pass/Aligned.sorted.bam.bai",
         gtf="genome/annotations.gtf"
     output:
+        bam_html="qualimap/star/bam/qualimapReport.html",
+        bam_results="qualimap/star/bam/genome_results.txt",
         rna_html="qualimap/star/rnaseq/qualimapReport.html",
         rna_results="qualimap/star/rnaseq/rnaseq_qc_results.txt"
     threads: 32
     shell:
         """
+        mkdir -p qualimap/star/bam
         mkdir -p qualimap/star/rnaseq
+
+        qualimap bamqc -nt {threads} \
+            --java-mem-size=192G \
+            -outdir qualimap/star/bam \
+            -bam {input.bam:q}
 
         samtools sort -n -@ {threads} -m 3G \
             -T "$TMPDIR/qualimap_sort" \
@@ -310,16 +316,25 @@ rule report:
         first_pass="alignment/star/first_pass/Log.final.out",
         second_pass="alignment/star/second_pass/Log.final.out",
         flagstat="star_flagstat.txt",
+        bamqc="qualimap/star/bam/genome_results.txt",
+        rnaseq="qualimap/star/rnaseq/rnaseq_qc_results.txt",
         duplicates="logs/star_duplicates",
-        counts="star_counts.tsv.summary",
-        rnaseq="qualimap/star/rnaseq/rnaseq_qc_results.txt"
+        counts="star_counts.tsv.summary"
     output:
-        "multiqc_report.html"
+        "multiqc_final/multiqc_report.html"
     shell:
         """
-        multiqc --force -d fastqs/qc/ fastqs/trimmed/qc/ \
-            alignment/star/ logs/ qualimap/star/rnaseq/ \
-            star_flagstat.txt star_counts.tsv.summary
+        multiqc --force -d \
+            fastqs/qc/ \
+            fastqs/trimmed/qc/ \
+            alignment/star/first_pass/ \
+            alignment/star/second_pass/ \
+            qualimap/star/bam/ \
+            qualimap/star/rnaseq/ \
+            logs/ \
+            star_flagstat.txt \
+            star_counts.tsv.summary \
+            -o multiqc_final/
         """
 
 
