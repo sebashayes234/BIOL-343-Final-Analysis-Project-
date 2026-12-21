@@ -1,0 +1,33 @@
+name: Final_Analysis_Project
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  # Python and Jupyter
+  - python=3.12.3
+  - ipykernel=6.29.5
+  # Quality control and adapter trimming
+  - fastqc=0.12.1
+  - cutadapt=4.9
+  - multiqc=1.17
+  # Alignment and post-processing
+  - star=2.7.10b
+  - samtools=1.6
+  - picard=3.2.0
+  - qualimap=2.3
+  - subread=2.0.6
+  - openjdk=17.0.3
+  # Differential expression and visualization
+  - pandas=2.2.2
+  - numpy=1.26.4
+  - pydeseq2=0.4.10
+  - scikit-learn=1.5.1
+  - seaborn=0.13.2
+  - matplotlib
+  # Workflow automation
+  - snakemake=8.14.0
+  - pyyaml=6.0.1
+  - graphviz
+  - wget
+
