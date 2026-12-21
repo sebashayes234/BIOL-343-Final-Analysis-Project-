@@ -42,6 +42,8 @@ automate the RNA-seq analysis.
 - `star_counts.tsv.summary` – Gene assignment statistics.
 - `DEGs_5dpf_fmr1_cortisol_vs_vehicle.csv` – Significant differentially
   expressed genes identified using PyDESeq2.
+- `overexpressed_genes.txt` – Overexpressed genes used for GO enrichment analysis.
+- `underexpressed_genes.txt` – Underexpressed genes used for GO enrichment analysis.
 ---
 ### Figures
 
@@ -49,6 +51,8 @@ automate the RNA-seq analysis.
 - `PCA.png` – Principal component analysis of all 96 libraries.
 - `PCA_VST.png` – Variance-stabilized PCA of the selected treatment groups.
 - `volcano.png` – Differential expression volcano plot.
+- `Overexpressed.png` – g:Profiler GO enrichment plot for overexpressed genes.
+- `Underexpressed.png` – g:Profiler GO enrichment plot for underexpressed genes.
 ---
 
 

@@ -1,0 +1,41 @@
+# Raw and trimmed sequencing reads
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+fastqs/
+# Alignment files
+*.bam
+*.bam.bai
+*.bai
+*.sam
+*.cram
+*.crai
+
+# Reference genome and STAR index
+genome/
+*.fna
+*.fna.gz
+*.fasta
+*.fasta.gz
+*.gtf
+*.gtf.gz
+
+# Intermediate alignment files
+alignment/
+dedup/
+
+# Individual FastQC reports
+*_fastqc.html
+*_fastqc.zip
+
+# Individual Qualimap reports
+qualimap/
+
+# Preliminary testing directories
+fastqs/trim_test/
+fastqs/trim_test_min20/
+strandedness_test/
+
+# Temporary Snakemake files
+.snakemake/
